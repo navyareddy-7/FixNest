@@ -8,7 +8,7 @@ except ImportError:
     print("pip install openpyxl first.")
     sys.exit(1)
 
-TEMPLATE = Path(r"c:\FixNest\Load_Test_Report.xlsx")
+TEMPLATE = Path(__file__).parent / "Load_Test_Report.xlsx"
 OUTPUT = Path(__file__).parent / "FixNest_Load_Test_Report.xlsx"
 
 def main():
