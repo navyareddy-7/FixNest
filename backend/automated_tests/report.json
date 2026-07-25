@@ -1,0 +1,5218 @@
+[
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.312294Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/no_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=no_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/empty_token",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=empty_token",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.314386Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/malformed",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=malformed",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/wrong_alg",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=wrong_alg",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/expired_like",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=expired_like",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/unread-count",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/active",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/history",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency/sos",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/contacts",
+    "method": "GET",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "unauthenticated/another_bad",
+    "status": "ERR",
+    "expected_status": [
+      401,
+      403
+    ],
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 0,
+    "test_category": "authn_bypass",
+    "note": "Token=another_bad",
+    "timestamp": "2026-07-25T10:01:02.315006Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4084,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /admin/admins",
+    "timestamp": "2026-07-25T10:01:10.926566Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4075,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /admin/admins",
+    "timestamp": "2026-07-25T10:01:19.098585Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4082,
+    "test_category": "authz_privesc",
+    "note": "Role hostel_admin called POST /admin/admins",
+    "timestamp": "2026-07-25T10:01:27.289655Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4105,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/admins",
+    "timestamp": "2026-07-25T10:01:31.394591Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4096,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/admins",
+    "timestamp": "2026-07-25T10:01:35.490263Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4083,
+    "test_category": "authz_privesc",
+    "note": "Role hostel_admin called GET /admin/admins",
+    "timestamp": "2026-07-25T10:01:39.574228Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4115,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /admin/admins/1",
+    "timestamp": "2026-07-25T10:01:43.689242Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4096,
+    "test_category": "authz_privesc",
+    "note": "Role worker called PUT /admin/admins/1",
+    "timestamp": "2026-07-25T10:01:47.785908Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "PUT",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4094,
+    "test_category": "authz_privesc",
+    "note": "Role hostel_admin called PUT /admin/admins/1",
+    "timestamp": "2026-07-25T10:01:51.879878Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "DELETE",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4086,
+    "test_category": "authz_privesc",
+    "note": "Role student called DELETE /admin/admins/1",
+    "timestamp": "2026-07-25T10:01:55.965659Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "DELETE",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4073,
+    "test_category": "authz_privesc",
+    "note": "Role worker called DELETE /admin/admins/1",
+    "timestamp": "2026-07-25T10:02:00.038804Z"
+  },
+  {
+    "endpoint": "/admin/admins/1",
+    "method": "DELETE",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4100,
+    "test_category": "authz_privesc",
+    "note": "Role hostel_admin called DELETE /admin/admins/1",
+    "timestamp": "2026-07-25T10:02:04.138938Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4098,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /hostels/",
+    "timestamp": "2026-07-25T10:02:08.237166Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4064,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /hostels/",
+    "timestamp": "2026-07-25T10:02:12.301495Z"
+  },
+  {
+    "endpoint": "/hostels/",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4095,
+    "test_category": "authz_privesc",
+    "note": "Role hostel_admin called POST /hostels/",
+    "timestamp": "2026-07-25T10:02:16.396859Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4098,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/workers",
+    "timestamp": "2026-07-25T10:02:20.494837Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4096,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/workers",
+    "timestamp": "2026-07-25T10:02:24.591030Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4082,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /admin/workers",
+    "timestamp": "2026-07-25T10:02:28.673011Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4082,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /admin/workers",
+    "timestamp": "2026-07-25T10:02:32.755007Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4077,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/students",
+    "timestamp": "2026-07-25T10:02:36.831770Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4102,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/students",
+    "timestamp": "2026-07-25T10:02:40.934045Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4047,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /admin/students",
+    "timestamp": "2026-07-25T10:02:44.981216Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4079,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /admin/students",
+    "timestamp": "2026-07-25T10:02:49.061908Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4080,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/analytics",
+    "timestamp": "2026-07-25T10:02:53.143422Z"
+  },
+  {
+    "endpoint": "/admin/analytics",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4082,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/analytics",
+    "timestamp": "2026-07-25T10:02:57.225869Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4091,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/users/search",
+    "timestamp": "2026-07-25T10:03:01.317326Z"
+  },
+  {
+    "endpoint": "/admin/users/search",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4091,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/users/search",
+    "timestamp": "2026-07-25T10:03:05.408451Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4079,
+    "test_category": "authz_privesc",
+    "note": "Role student called GET /admin/users/1",
+    "timestamp": "2026-07-25T10:03:09.487640Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4091,
+    "test_category": "authz_privesc",
+    "note": "Role worker called GET /admin/users/1",
+    "timestamp": "2026-07-25T10:03:13.578992Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4066,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /admin/users/1",
+    "timestamp": "2026-07-25T10:03:17.644615Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4068,
+    "test_category": "authz_privesc",
+    "note": "Role worker called PUT /admin/users/1",
+    "timestamp": "2026-07-25T10:03:21.712563Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4109,
+    "test_category": "authz_privesc",
+    "note": "Role student called DELETE /admin/users/1",
+    "timestamp": "2026-07-25T10:03:25.821217Z"
+  },
+  {
+    "endpoint": "/admin/users/1",
+    "method": "DELETE",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4101,
+    "test_category": "authz_privesc",
+    "note": "Role worker called DELETE /admin/users/1",
+    "timestamp": "2026-07-25T10:03:29.922009Z"
+  },
+  {
+    "endpoint": "/admin/users/1/status",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4096,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /admin/users/1/status",
+    "timestamp": "2026-07-25T10:03:34.018398Z"
+  },
+  {
+    "endpoint": "/admin/users/1/status",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4092,
+    "test_category": "authz_privesc",
+    "note": "Role worker called PUT /admin/users/1/status",
+    "timestamp": "2026-07-25T10:03:38.110190Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4102,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /admin/complaints/1/assign",
+    "timestamp": "2026-07-25T10:03:42.212088Z"
+  },
+  {
+    "endpoint": "/admin/complaints/1/assign",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4090,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /admin/complaints/1/assign",
+    "timestamp": "2026-07-25T10:03:46.302069Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4090,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /rooms/",
+    "timestamp": "2026-07-25T10:03:50.391790Z"
+  },
+  {
+    "endpoint": "/rooms/",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4083,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /rooms/",
+    "timestamp": "2026-07-25T10:03:54.474911Z"
+  },
+  {
+    "endpoint": "/rooms/1",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4114,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /rooms/1",
+    "timestamp": "2026-07-25T10:03:58.588427Z"
+  },
+  {
+    "endpoint": "/rooms/1",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4114,
+    "test_category": "authz_privesc",
+    "note": "Role worker called PUT /rooms/1",
+    "timestamp": "2026-07-25T10:04:02.702076Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4126,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /notices/",
+    "timestamp": "2026-07-25T10:04:06.827810Z"
+  },
+  {
+    "endpoint": "/notices/",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4132,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /notices/",
+    "timestamp": "2026-07-25T10:04:10.959938Z"
+  },
+  {
+    "endpoint": "/notices/1",
+    "method": "DELETE",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4129,
+    "test_category": "authz_privesc",
+    "note": "Role student called DELETE /notices/1",
+    "timestamp": "2026-07-25T10:04:15.089133Z"
+  },
+  {
+    "endpoint": "/notices/1",
+    "method": "DELETE",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4129,
+    "test_category": "authz_privesc",
+    "note": "Role worker called DELETE /notices/1",
+    "timestamp": "2026-07-25T10:04:19.218606Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4096,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /notifications/send",
+    "timestamp": "2026-07-25T10:04:23.314544Z"
+  },
+  {
+    "endpoint": "/notifications/send",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4083,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /notifications/send",
+    "timestamp": "2026-07-25T10:04:27.398131Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4123,
+    "test_category": "authz_privesc",
+    "note": "Role student called POST /emergency-hotline/",
+    "timestamp": "2026-07-25T10:04:31.520937Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4141,
+    "test_category": "authz_privesc",
+    "note": "Role worker called POST /emergency-hotline/",
+    "timestamp": "2026-07-25T10:04:35.661526Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4124,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /emergency-hotline/",
+    "timestamp": "2026-07-25T10:04:39.785563Z"
+  },
+  {
+    "endpoint": "/emergency-hotline/",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4126,
+    "test_category": "authz_privesc",
+    "note": "Role worker called PUT /emergency-hotline/",
+    "timestamp": "2026-07-25T10:04:43.911716Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": 403,
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4109,
+    "test_category": "authz_privesc",
+    "note": "Role student called PUT /complaints/1/status",
+    "timestamp": "2026-07-25T10:04:48.020387Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4098,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:17.493974Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4085,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:25.653602Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4069,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:33.761276Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4064,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:41.905067Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4059,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:11:45.964029Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4066,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:50.029809Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4084,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:54.113996Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4056,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:11:58.170205Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4079,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /auth/me but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:02.248854Z"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "PUT",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4090,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:12:06.338548Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4095,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /auth/change-password but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:10.433918Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4079,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /auth/change-password but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:14.512647Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /auth/change-password but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:18.587520Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4096,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /auth/change-password but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:22.684321Z"
+  },
+  {
+    "endpoint": "/auth/change-password",
+    "method": "POST",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4115,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:12:26.799068Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4083,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/ but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:30.882417Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4083,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/ but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:34.965967Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/ but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:39.040884Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4063,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/ but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:43.103482Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4080,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:12:47.183981Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4066,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:12:51.250174Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4077,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:12:55.326868Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4095,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/ but got NET_ERR",
+    "timestamp": "2026-07-25T10:12:59.421776Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4081,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:13:03.503095Z"
+  },
+  {
+    "endpoint": "/complaints/",
+    "method": "POST",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4100,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:13:07.602754Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4092,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/1 but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:11.694533Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4115,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/1 but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:15.809734Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4087,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/1 but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:19.896784Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4070,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/1 but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:23.967140Z"
+  },
+  {
+    "endpoint": "/complaints/1",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4111,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:13:28.077736Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4103,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/search but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:32.180948Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4107,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/search but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:36.288158Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4088,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/search but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:40.376445Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4065,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/search but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:44.441591Z"
+  },
+  {
+    "endpoint": "/complaints/search",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4069,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:13:48.510722Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4079,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/1/status but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:52.589723Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/1/status but got NET_ERR",
+    "timestamp": "2026-07-25T10:13:56.664537Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4093,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:14:00.757083Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4067,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/1/status but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:04.824100Z"
+  },
+  {
+    "endpoint": "/complaints/1/status",
+    "method": "PUT",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4073,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:14:08.897432Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4100,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:12.997811Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:17.072772Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4072,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:21.144768Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:25.219664Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "POST",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4088,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:14:29.307636Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4072,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:33.379776Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4127,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:37.506370Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4132,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: student should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:41.638344Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4106,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: worker should access /complaints/1/comments but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:45.744060Z"
+  },
+  {
+    "endpoint": "/complaints/1/comments",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4138,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:14:49.882141Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4105,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/workers but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:53.986795Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /admin/workers but got NET_ERR",
+    "timestamp": "2026-07-25T10:14:58.062273Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4070,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:02.131964Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4065,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:06.197330Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4080,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:10.277622Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4111,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/workers but got NET_ERR",
+    "timestamp": "2026-07-25T10:15:14.388350Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4075,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /admin/workers but got NET_ERR",
+    "timestamp": "2026-07-25T10:15:18.463490Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4094,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:22.557107Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4082,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:26.639064Z"
+  },
+  {
+    "endpoint": "/admin/workers",
+    "method": "POST",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4094,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:30.733161Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4072,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/admins but got NET_ERR",
+    "timestamp": "2026-07-25T10:15:34.805070Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4087,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:38.892238Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4065,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:42.956812Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4062,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:47.018428Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4122,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:51.140570Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4067,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/admins but got NET_ERR",
+    "timestamp": "2026-07-25T10:15:55.207692Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4069,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:15:59.276526Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4057,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:03.333497Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4083,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:07.417690Z"
+  },
+  {
+    "endpoint": "/admin/admins",
+    "method": "POST",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4085,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:11.503065Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4051,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/students but got NET_ERR",
+    "timestamp": "2026-07-25T10:16:15.554312Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "hostel_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4101,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: hostel_admin should access /admin/students but got NET_ERR",
+    "timestamp": "2026-07-25T10:16:19.655686Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "student",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4048,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:23.703205Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "worker",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4064,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:27.767383Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "GET",
+    "role": "unauthenticated",
+    "status": "NET_ERR",
+    "expected_status": "4xx",
+    "finding": false,
+    "severity": "info",
+    "response_time_ms": 4081,
+    "test_category": "rbac_matrix",
+    "note": "OK - access denied as expected",
+    "timestamp": "2026-07-25T10:16:31.848195Z"
+  },
+  {
+    "endpoint": "/admin/students",
+    "method": "POST",
+    "role": "super_admin",
+    "status": "NET_ERR",
+    "expected_status": "2xx",
+    "finding": false,
+    "severity": "low",
+    "response_time_ms": 4045,
+    "test_category": "rbac_matrix",
+    "note": "RBAC gap: super_admin should access /admin/students but got NET_ERR",
+    "timestamp": "2026-07-25T10:16:35.893027Z"
+  }
+]

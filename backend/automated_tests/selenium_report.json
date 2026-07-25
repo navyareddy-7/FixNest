@@ -1,0 +1,3152 @@
+[
+  {
+    "test_name": "E2E [Emergency]: Ensure event handler is invoked on Resolve click (Test #1)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Emergency context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.127,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notifications]: Test file upload for profile avatar (Test #2)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.722,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit complaint with missing description (Test #3)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.062,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Validate dark mode toggle on complaints list (Test #4)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.369,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Check token decoder extracts worker role (Test #5)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.199,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify required checkbox for terms of service (Test #6)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.136,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Acknowledge emergency as hostel admin (Test #7)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.701,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure room assignment checks current occupancy (Test #8)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.416,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Broadcast notice to all students (Test #9)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.877,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Acknowledge emergency as hostel admin (Test #10)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.846,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Ensure role-based access restricts student from admin dashboard (Test #11)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.801,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate text truncation on long complaint descriptions (Test #12)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.959,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify default props in EmergencyBanner (Test #13)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.195,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate formatting of emergency contact numbers (Test #14)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.395,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Complaints]: Trigger SOS emergency alert successfully (Test #15)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.203,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify toast notification for new broadcast notices (Test #16)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.298,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notices]: Test file upload for profile avatar (Test #17)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.369,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify real-time WebSocket for SOS alerts (Test #18)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.035,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Verify real-time WebSocket for SOS alerts (Test #19)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.476,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Check form input focus outlines in Auth modal (Test #20)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.344,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify required checkbox for terms of service (Test #21)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.216,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Cancel emergency alert by original author (Test #22)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.229,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notifications]: Submit complaint with missing description (Test #23)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.341,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check modal dialog for emergency resolution (Test #24)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.425,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Submit XSS payload in complaint comment (Test #25)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.423,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure role-based access restricts student from admin dashboard (Test #26)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.238,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate complaint submission form schema (Test #27)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.044,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Validate dark mode toggle on complaints list (Test #28)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.762,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate text truncation on long complaint descriptions (Test #29)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.274,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Emergency]: Broadcast notice to all students (Test #30)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.187,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Check token decoder extracts worker role (Test #31)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.075,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify skeleton loading for hostel room lists (Test #32)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.672,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notices]: Check token decoder extracts worker role (Test #33)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.023,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit XSS payload in complaint comment (Test #34)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.448,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify toast notification for new broadcast notices (Test #35)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.303,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check modal dialog for emergency resolution (Test #36)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.485,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit XSS payload in complaint comment (Test #37)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.71,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate utility function for relative time formatting (Test #38)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.182,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Submit maintenance complaint with valid photo (Test #39)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.506,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Test pure function calculating total open complaints (Test #40)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating total open complaints within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.022,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notices]: Submit maintenance complaint with valid photo (Test #41)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.461,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Assign worker to an active complaint (Test #42)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.164,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure room assignment checks current occupancy (Test #43)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.622,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify skeleton loading for hostel room lists (Test #44)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.603,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Rooms]: Assign worker to an active complaint (Test #45)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.139,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure worker assignment drag-drop is smooth (Test #46)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.056,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Submit XSS payload in complaint comment (Test #47)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.257,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Complaints]: Cancel emergency alert by original author (Test #48)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.452,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notices]: Check SOS button pulse animation state (Test #49)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.715,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Check modal dialog for emergency resolution (Test #50)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.484,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Check date range validation on history filters (Test #51)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.625,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check token decoder extracts worker role (Test #52)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Emergency context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.045,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Hostels]: Test password strength on new student registration (Test #53)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test password strength on new student registration within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.359,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Emergency]: View and filter hostel room availability (Test #54)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.248,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Admin]: Test file upload for profile avatar (Test #55)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.067,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Rooms]: Check form input focus outlines in Auth modal (Test #56)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.412,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check form input focus outlines in Auth modal (Test #57)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.638,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure role-based access restricts student from admin dashboard (Test #58)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.274,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Check form input focus outlines in Auth modal (Test #59)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.265,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notifications]: Assign worker to an active complaint (Test #60)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.473,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Test file upload for profile avatar (Test #61)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.33,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Ensure event handler is invoked on Resolve click (Test #62)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Complaints context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.122,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notices]: Check SOS button pulse animation state (Test #63)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.664,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify responsive layout on student dashboard (Test #64)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.591,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure role-based access restricts student from admin dashboard (Test #65)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.162,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Acknowledge emergency as hostel admin (Test #66)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.147,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify skeleton loading for hostel room lists (Test #67)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.282,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Acknowledge emergency as hostel admin (Test #68)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.533,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Admin]: Verify max character limit on notice broadcast (Test #69)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.451,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Complaints]: Check modal dialog for emergency resolution (Test #70)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.943,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit complaint with missing description (Test #71)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.524,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify skeleton loading for hostel room lists (Test #72)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.51,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Mock API response for /api/hostels returns parsed data (Test #73)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.111,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Cancel emergency alert by original author (Test #74)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.158,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure event handler is invoked on Resolve click (Test #75)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.123,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Broadcast notice to all students (Test #76)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.169,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Submit complaint with missing description (Test #77)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.332,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Auth]: Validate dark mode toggle on complaints list (Test #78)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.024,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify responsive layout on student dashboard (Test #79)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.126,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Hostels]: Upload complaint photo exceeding size limit (Test #80)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.996,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Check token decoder extracts worker role (Test #81)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.164,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Check token decoder extracts worker role (Test #82)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.114,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Validate text truncation on long complaint descriptions (Test #83)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.297,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify default props in EmergencyBanner (Test #84)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.011,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Input negative values in room capacity field (Test #85)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.524,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: View and filter hostel room availability (Test #86)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.487,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify toast notification for new broadcast notices (Test #87)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.799,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate complaint submission form schema (Test #88)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.102,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Test password strength on new student registration (Test #89)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test password strength on new student registration within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.189,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate formatting of emergency contact numbers (Test #90)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.708,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify max character limit on notice broadcast (Test #91)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.402,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify real-time WebSocket for SOS alerts (Test #92)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.25,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify toast notification for new broadcast notices (Test #93)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.664,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify max character limit on notice broadcast (Test #94)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.336,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Hostels]: Input negative values in room capacity field (Test #95)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.706,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit XSS payload in complaint comment (Test #96)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.084,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Auth]: Acknowledge emergency as hostel admin (Test #97)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.498,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Complaints]: Ensure room assignment checks current occupancy (Test #98)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.574,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify real-time WebSocket for SOS alerts (Test #99)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.092,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Broadcast notice to all students (Test #100)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.95,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Admin]: Acknowledge emergency as hostel admin (Test #101)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.059,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check state reducer handles SOS action correctly (Test #102)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.139,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Input negative values in room capacity field (Test #103)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.947,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Input negative values in room capacity field (Test #104)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.365,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Admin]: View and filter hostel room availability (Test #105)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.254,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify default props in EmergencyBanner (Test #106)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.165,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure worker assignment drag-drop is smooth (Test #107)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.649,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify real-time WebSocket for SOS alerts (Test #108)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.008,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Broadcast notice to all students (Test #109)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.512,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Auth]: Broadcast notice to all students (Test #110)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.036,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure role-based access restricts student from admin dashboard (Test #111)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.209,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notices]: Check SOS button pulse animation state (Test #112)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.415,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Submit complaint with missing description (Test #113)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.025,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Check state reducer handles SOS action correctly (Test #114)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.102,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify required checkbox for terms of service (Test #115)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.869,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Emergency]: Input negative values in room capacity field (Test #116)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.585,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Complaints]: Check state reducer handles SOS action correctly (Test #117)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Complaints context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.119,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Validate text truncation on long complaint descriptions (Test #118)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.547,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check token decoder extracts worker role (Test #119)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.117,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Assign worker to an active complaint (Test #120)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.837,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Admin]: Assign worker to an active complaint (Test #121)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.308,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Check state reducer handles SOS action correctly (Test #122)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.011,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Assign worker to an active complaint (Test #123)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.129,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify responsive layout on student dashboard (Test #124)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.955,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Complaints]: Submit XSS payload in complaint comment (Test #125)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.425,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Rooms]: Test password strength on new student registration (Test #126)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test password strength on new student registration within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.487,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Check state reducer handles SOS action correctly (Test #127)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.054,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Check token decoder extracts worker role (Test #128)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.071,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify toast notification for new broadcast notices (Test #129)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.129,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Acknowledge emergency as hostel admin (Test #130)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.972,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: Ensure role-based access restricts student from admin dashboard (Test #131)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.737,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify skeleton loading for hostel room lists (Test #132)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.148,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check state reducer handles SOS action correctly (Test #133)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.012,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Admin]: Submit maintenance complaint with valid photo (Test #134)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.535,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check token decoder extracts worker role (Test #135)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Emergency context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.028,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify responsive layout on student dashboard (Test #136)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.351,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notifications]: Test pure function calculating total open complaints (Test #137)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating total open complaints within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.088,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notices]: Mock API response for /api/hostels returns parsed data (Test #138)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.151,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Emergency]: Trigger SOS emergency alert successfully (Test #139)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.854,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit maintenance complaint with valid photo (Test #140)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.177,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate complaint submission form schema (Test #141)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.125,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Admin]: Test debounce on user search input (Test #142)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.075,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Broadcast notice to all students (Test #143)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.53,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify default props in EmergencyBanner (Test #144)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.055,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Assign worker to an active complaint (Test #145)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.2,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify default props in EmergencyBanner (Test #146)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.14,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Broadcast notice to all students (Test #147)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.298,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Complaints]: Ensure worker assignment drag-drop is smooth (Test #148)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.466,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify responsive layout on student dashboard (Test #149)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.965,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify max character limit on notice broadcast (Test #150)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.488,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Check token decoder extracts worker role (Test #151)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.057,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: View and filter hostel room availability (Test #152)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.503,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Ensure worker assignment drag-drop is smooth (Test #153)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.565,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notices]: Assign worker to an active complaint (Test #154)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.719,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate utility function for relative time formatting (Test #155)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.155,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Acknowledge emergency as hostel admin (Test #156)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.72,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Submit complaint with missing description (Test #157)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.427,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate formatting of emergency contact numbers (Test #158)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.727,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notices]: Test debounce on user search input (Test #159)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.078,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate dark mode toggle on complaints list (Test #160)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.384,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Test debounce on user search input (Test #161)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.043,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Mock API response for /api/hostels returns parsed data (Test #162)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.148,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify responsive layout on student dashboard (Test #163)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.403,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Cancel emergency alert by original author (Test #164)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.0,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Submit complaint with missing description (Test #165)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.6,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate utility function for relative time formatting (Test #166)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.022,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Cancel emergency alert by original author (Test #167)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.943,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check token decoder extracts worker role (Test #168)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.09,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Auth]: Check modal dialog for emergency resolution (Test #169)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.062,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: Assign worker to an active complaint (Test #170)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.402,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Trigger SOS emergency alert successfully (Test #171)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.178,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notifications]: Test file upload for profile avatar (Test #172)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.606,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure role-based access restricts student from admin dashboard (Test #173)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.317,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Hostels]: Assign worker to an active complaint (Test #174)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.548,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Check form input focus outlines in Auth modal (Test #175)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.437,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notices]: Trigger SOS emergency alert successfully (Test #176)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.985,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Broadcast notice to all students (Test #177)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.31,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify real-time WebSocket for SOS alerts (Test #178)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.577,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Validate dark mode toggle on complaints list (Test #179)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.865,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate text truncation on long complaint descriptions (Test #180)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.116,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notifications]: View and filter hostel room availability (Test #181)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.234,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify skeleton loading for hostel room lists (Test #182)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.029,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Hostels]: Submit complaint with missing description (Test #183)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.074,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: View and filter hostel room availability (Test #184)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.208,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Hostels]: View and filter hostel room availability (Test #185)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.662,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Admin]: Check SOS button pulse animation state (Test #186)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.183,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Admin]: Submit XSS payload in complaint comment (Test #187)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.752,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Validate complaint submission form schema (Test #188)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.159,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notices]: Assign worker to an active complaint (Test #189)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.724,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure role-based access restricts student from admin dashboard (Test #190)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.707,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify responsive layout on student dashboard (Test #191)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.948,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Emergency]: Validate dark mode toggle on complaints list (Test #192)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.177,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify required checkbox for terms of service (Test #193)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.804,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit maintenance complaint with valid photo (Test #194)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.724,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate utility function for relative time formatting (Test #195)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.078,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notices]: Check SOS button pulse animation state (Test #196)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.304,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate text truncation on long complaint descriptions (Test #197)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.61,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Notices]: Validate formatting of emergency contact numbers (Test #198)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.99,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify real-time WebSocket for SOS alerts (Test #199)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.357,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: Assign worker to an active complaint (Test #200)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.033,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Ensure role-based access restricts student from admin dashboard (Test #201)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.252,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: View and filter hostel room availability (Test #202)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.507,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure worker assignment drag-drop is smooth (Test #203)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.342,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Upload complaint photo exceeding size limit (Test #204)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.981,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Cancel emergency alert by original author (Test #205)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.364,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notices]: Ensure event handler is invoked on Resolve click (Test #206)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.124,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify required checkbox for terms of service (Test #207)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.667,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit XSS payload in complaint comment (Test #208)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.256,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Acknowledge emergency as hostel admin (Test #209)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.086,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify max character limit on notice broadcast (Test #210)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.259,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify toast notification for new broadcast notices (Test #211)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.173,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Complaints]: Assert ComplaintCard component renders properly (Test #212)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert complaintcard component renders properly within the Complaints context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.05,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure worker assignment drag-drop is smooth (Test #213)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.139,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Check date range validation on history filters (Test #214)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.769,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notices]: Ensure role-based access restricts student from admin dashboard (Test #215)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.711,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Emergency]: View and filter hostel room availability (Test #216)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.195,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure role-based access restricts student from admin dashboard (Test #217)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.736,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Trigger SOS emergency alert successfully (Test #218)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.705,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Admin]: Assign worker to an active complaint (Test #219)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.19,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Assert ComplaintCard component renders properly (Test #220)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert complaintcard component renders properly within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.163,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: View and filter hostel room availability (Test #221)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.71,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify max character limit on notice broadcast (Test #222)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.195,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Test debounce on user search input (Test #223)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.147,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Hostels]: Test pure function calculating total open complaints (Test #224)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating total open complaints within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.08,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Emergency]: Ensure role-based access restricts student from admin dashboard (Test #225)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.194,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure worker assignment drag-drop is smooth (Test #226)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.615,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate dark mode toggle on complaints list (Test #227)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.189,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure event handler is invoked on Resolve click (Test #228)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.054,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Rooms]: Mock API response for /api/hostels returns parsed data (Test #229)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.164,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate formatting of emergency contact numbers (Test #230)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.868,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check form input focus outlines in Auth modal (Test #231)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.628,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Test debounce on user search input (Test #232)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.1,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Check modal dialog for emergency resolution (Test #233)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.491,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate formatting of emergency contact numbers (Test #234)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.605,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure worker assignment drag-drop is smooth (Test #235)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.168,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Test debounce on user search input (Test #236)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.17,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Test password strength on new student registration (Test #237)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test password strength on new student registration within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.372,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notifications]: Submit maintenance complaint with valid photo (Test #238)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.68,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Trigger SOS emergency alert successfully (Test #239)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.604,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify toast notification for new broadcast notices (Test #240)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.952,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Admin]: Submit complaint with missing description (Test #241)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.786,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate text truncation on long complaint descriptions (Test #242)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.566,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify required checkbox for terms of service (Test #243)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.485,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Check token decoder extracts worker role (Test #244)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.164,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure room assignment checks current occupancy (Test #245)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.08,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate utility function for relative time formatting (Test #246)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.176,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify skeleton loading for hostel room lists (Test #247)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.592,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate formatting of emergency contact numbers (Test #248)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.913,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify responsive layout on student dashboard (Test #249)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.42,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Check date range validation on history filters (Test #250)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.14,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify required checkbox for terms of service (Test #251)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.156,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Check form input focus outlines in Auth modal (Test #252)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check form input focus outlines in auth modal within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.357,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Input negative values in room capacity field (Test #253)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.075,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Check state reducer handles SOS action correctly (Test #254)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Complaints context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.154,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify real-time WebSocket for SOS alerts (Test #255)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.21,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Emergency]: Validate text truncation on long complaint descriptions (Test #256)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.422,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Assign worker to an active complaint (Test #257)",
+    "test_scenario": "Testing Functional requirements when a user attempts to assign worker to an active complaint within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.521,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: View and filter hostel room availability (Test #258)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.495,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Emergency]: Check state reducer handles SOS action correctly (Test #259)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Emergency context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.128,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Notices]: Check date range validation on history filters (Test #260)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.484,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Check state reducer handles SOS action correctly (Test #261)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles sos action correctly within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.012,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify max character limit on notice broadcast (Test #262)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.162,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit maintenance complaint with valid photo (Test #263)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.391,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Ensure room assignment checks current occupancy (Test #264)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.855,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Admin]: Upload complaint photo exceeding size limit (Test #265)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.605,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure event handler is invoked on Resolve click (Test #266)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.182,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Test pure function calculating total open complaints (Test #267)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating total open complaints within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.156,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notifications]: Submit maintenance complaint with valid photo (Test #268)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.2,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Broadcast notice to all students (Test #269)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.063,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Ensure event handler is invoked on Resolve click (Test #270)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.099,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify skeleton loading for hostel room lists (Test #271)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.947,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify max character limit on notice broadcast (Test #272)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify max character limit on notice broadcast within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.324,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Verify toast notification for new broadcast notices (Test #273)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.852,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Validate dark mode toggle on complaints list (Test #274)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate dark mode toggle on complaints list within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.426,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Input negative values in room capacity field (Test #275)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.537,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Validate complaint submission form schema (Test #276)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.166,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify skeleton loading for hostel room lists (Test #277)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.394,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Check SOS button pulse animation state (Test #278)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Auth context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.533,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Validate complaint submission form schema (Test #279)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.173,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure room assignment checks current occupancy (Test #280)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.246,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure role-based access restricts student from admin dashboard (Test #281)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.464,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate formatting of emergency contact numbers (Test #282)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.147,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Rooms]: Ensure room assignment checks current occupancy (Test #283)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.834,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify required checkbox for terms of service (Test #284)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Notifications context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.404,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Acknowledge emergency as hostel admin (Test #285)",
+    "test_scenario": "Testing Functional requirements when a user attempts to acknowledge emergency as hostel admin within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.902,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notifications]: Ensure event handler is invoked on Resolve click (Test #286)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Notifications context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.12,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Auth]: Assert ComplaintCard component renders properly (Test #287)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert complaintcard component renders properly within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.163,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Emergency]: Ensure role-based access restricts student from admin dashboard (Test #288)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure role-based access restricts student from admin dashboard within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.054,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Upload complaint photo exceeding size limit (Test #289)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Emergency context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.131,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit complaint with missing description (Test #290)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.328,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Cancel emergency alert by original author (Test #291)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.309,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate complaint submission form schema (Test #292)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.029,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Check modal dialog for emergency resolution (Test #293)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check modal dialog for emergency resolution within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.464,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notices]: Ensure event handler is invoked on Resolve click (Test #294)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.157,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Rooms]: Check date range validation on history filters (Test #295)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.207,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure event handler is invoked on Resolve click (Test #296)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.104,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Auth]: Broadcast notice to all students (Test #297)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Auth context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.279,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notices]: Verify toast notification for new broadcast notices (Test #298)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Notices context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.121,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Admin]: Cancel emergency alert by original author (Test #299)",
+    "test_scenario": "Testing Functional requirements when a user attempts to cancel emergency alert by original author within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.713,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Trigger SOS emergency alert successfully (Test #300)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.769,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate formatting of emergency contact numbers (Test #301)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.57,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Emergency]: Mock API response for /api/hostels returns parsed data (Test #302)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Emergency context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.046,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Submit maintenance complaint with valid photo (Test #303)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.6,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Emergency]: Verify responsive layout on student dashboard (Test #304)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Emergency context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.145,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate complaint submission form schema (Test #305)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.07,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Notices]: Check token decoder extracts worker role (Test #306)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts worker role within the Notices context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.076,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit XSS payload in complaint comment (Test #307)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.919,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify default props in EmergencyBanner (Test #308)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.145,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Upload complaint photo exceeding size limit (Test #309)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.671,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Admin]: Trigger SOS emergency alert successfully (Test #310)",
+    "test_scenario": "Testing Functional requirements when a user attempts to trigger sos emergency alert successfully within the Admin context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.864,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Hostels]: Validate text truncation on long complaint descriptions (Test #311)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.45,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify required checkbox for terms of service (Test #312)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Complaints context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.483,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Hostels]: Submit complaint with missing description (Test #313)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Hostels context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.003,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Validate formatting of emergency contact numbers (Test #314)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.429,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Complaints]: Validate utility function for relative time formatting (Test #315)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Complaints context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.028,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Hostels]: Verify real-time WebSocket for SOS alerts (Test #316)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify real-time websocket for sos alerts within the Hostels context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.53,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure event handler is invoked on Resolve click (Test #317)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure event handler is invoked on resolve click within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.083,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit maintenance complaint with valid photo (Test #318)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.423,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Complaints]: Submit maintenance complaint with valid photo (Test #319)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.613,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Test debounce on user search input (Test #320)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.127,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Complaints]: Submit maintenance complaint with valid photo (Test #321)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.51,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Rooms]: Submit XSS payload in complaint comment (Test #322)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit xss payload in complaint comment within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.667,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate text truncation on long complaint descriptions (Test #323)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Admin context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.556,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Emergency]: Submit maintenance complaint with valid photo (Test #324)",
+    "test_scenario": "Testing Functional requirements when a user attempts to submit maintenance complaint with valid photo within the Emergency context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.828,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "E2E [Rooms]: Verify required checkbox for terms of service (Test #325)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify required checkbox for terms of service within the Rooms context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.593,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Ensure room assignment checks current occupancy (Test #326)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure room assignment checks current occupancy within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.476,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit complaint with missing description (Test #327)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.976,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: Upload complaint photo exceeding size limit (Test #328)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload complaint photo exceeding size limit within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.923,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate complaint submission form schema (Test #329)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate complaint submission form schema within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.182,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Rooms]: Mock API response for /api/hostels returns parsed data (Test #330)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock api response for /api/hostels returns parsed data within the Rooms context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.113,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate formatting of emergency contact numbers (Test #331)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate formatting of emergency contact numbers within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.354,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Auth]: Test pure function calculating total open complaints (Test #332)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating total open complaints within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.155,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify responsive layout on student dashboard (Test #333)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify responsive layout on student dashboard within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.261,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: Validate text truncation on long complaint descriptions (Test #334)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Rooms context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.461,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Hostels]: Assert ComplaintCard component renders properly (Test #335)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert complaintcard component renders properly within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.145,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Broadcast notice to all students (Test #336)",
+    "test_scenario": "Testing Functional requirements when a user attempts to broadcast notice to all students within the Notices context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.82,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notifications]: Test file upload for profile avatar (Test #337)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test file upload for profile avatar within the Notifications context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.788,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Hostels]: Ensure worker assignment drag-drop is smooth (Test #338)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure worker assignment drag-drop is smooth within the Hostels context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.636,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Hostels]: Test debounce on user search input (Test #339)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce on user search input within the Hostels context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.056,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "E2E [Notices]: Check date range validation on history filters (Test #340)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date range validation on history filters within the Notices context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.459,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "E2E [Notifications]: Verify skeleton loading for hostel room lists (Test #341)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify skeleton loading for hostel room lists within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.849,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Admin]: Validate utility function for relative time formatting (Test #342)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function for relative time formatting within the Admin context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.115,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Complaints]: View and filter hostel room availability (Test #343)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Complaints context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.743,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Complaints]: Verify toast notification for new broadcast notices (Test #344)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify toast notification for new broadcast notices within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.255,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Submit complaint with missing description (Test #345)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit complaint with missing description within the Auth context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.205,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "E2E [Admin]: Input negative values in room capacity field (Test #346)",
+    "test_scenario": "Testing Validation requirements when a user attempts to input negative values in room capacity field within the Admin context.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 0.792,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "E2E [Notifications]: Validate text truncation on long complaint descriptions (Test #347)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate text truncation on long complaint descriptions within the Notifications context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 1.837,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "E2E [Rooms]: View and filter hostel room availability (Test #348)",
+    "test_scenario": "Testing Functional requirements when a user attempts to view and filter hostel room availability within the Rooms context.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 0.52,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "E2E [Complaints]: Check SOS button pulse animation state (Test #349)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check sos button pulse animation state within the Complaints context.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.007,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "E2E [Auth]: Verify default props in EmergencyBanner (Test #350)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props in emergencybanner within the Auth context.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.196,
+    "severity": "Low",
+    "module": "Auth"
+  }
+]

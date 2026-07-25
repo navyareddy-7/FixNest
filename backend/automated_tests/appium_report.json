@@ -1,0 +1,3152 @@
+[
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify FaceID/TouchID for quick student login (Test #1)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.653,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Assert native bridge module returns valid room list JSON (Test #2)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.127,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Assert native bridge module returns valid room list JSON (Test #3)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.091,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check background app refresh fetches new notices (Test #4)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.417,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #5)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Notices context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.087,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Validate haptic feedback when pressing SOS button (Test #6)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.821,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Assert native bridge module returns valid room list JSON (Test #7)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.125,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #8)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.081,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Verify swipe to delete gesture on complaints list (Test #9)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.127,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check dark mode transitions in student profile components (Test #10)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.097,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify default props assigned to SOSButton wrapper (Test #11)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.032,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check landscape orientation lock during emergency alerts (Test #12)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check landscape orientation lock during emergency alerts within the Notices context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.116,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test pure function calculating distance to hostel admin (Test #13)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.071,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Ensure dynamic type scales notice text correctly (Test #14)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Notices context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.586,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check background app refresh fetches new notices (Test #15)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.194,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify pinch-to-zoom on complaint photo attachments (Test #16)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.314,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify default props assigned to SOSButton wrapper (Test #17)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.115,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify push notification payload routes to assigned worker (Test #18)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.418,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure offline mode caches emergency contacts locally (Test #19)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.385,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check date picker wheel validation for hostel leave requests (Test #20)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.793,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Ensure gesture handler invoked on double tap to acknowledge (Test #21)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.081,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Upload camera roll photo of leak exceeding memory limits (Test #22)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.567,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Verify pinch-to-zoom on complaint photo attachments (Test #23)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.258,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Submit student email field with autocorrect disabled (Test #24)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.118,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #25)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.568,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test debounce utility wrapper for rapid worker assignment taps (Test #26)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.089,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check required checkbox validation in student housing agreement (Test #27)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.597,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check state reducer handles offline SOS action correctly (Test #28)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.094,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Upload camera roll photo of leak exceeding memory limits (Test #29)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.205,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Submit student email field with autocorrect disabled (Test #30)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.608,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Submit student email field with autocorrect disabled (Test #31)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.12,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify swipe to delete gesture on complaints list (Test #32)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.771,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate camera integration for uploading maintenance photos (Test #33)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.473,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Validate strict numeric keyboard for emergency contact numbers (Test #34)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate strict numeric keyboard for emergency contact numbers within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.785,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify character limits trigger native warning on complaint details (Test #35)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.331,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate camera integration for uploading maintenance photos (Test #36)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.107,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Verify push notification payload routes to assigned worker (Test #37)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.882,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check pull-to-refresh animation on emergency history (Test #38)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.206,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify push notification payload routes to assigned worker (Test #39)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.248,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #40)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.822,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check background app refresh fetches new notices (Test #41)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.249,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check app restoration when returning to active SOS state (Test #42)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.025,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Mock local SQLite DB returns cached emergency contacts (Test #43)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.097,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check background app refresh fetches new notices (Test #44)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.399,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Test GPS location permission prompts for emergency alerts (Test #45)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.584,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check state reducer handles offline SOS action correctly (Test #46)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.082,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate share sheet integration for hostel rules PDF (Test #47)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.478,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Ensure offline mode caches emergency contacts locally (Test #48)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.173,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Submit student email field with autocorrect disabled (Test #49)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.311,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Upload camera roll photo of leak exceeding memory limits (Test #50)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.059,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check app restoration when returning to active SOS state (Test #51)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.926,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Ensure biometric lockout handled safely for hostel admin (Test #52)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.141,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check app restoration when returning to active SOS state (Test #53)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.847,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check dark mode transitions in student profile components (Test #54)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.332,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Mock local SQLite DB returns cached emergency contacts (Test #55)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.089,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test GPS location permission prompts for emergency alerts (Test #56)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.048,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Submit student email field with autocorrect disabled (Test #57)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.952,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit SQLi payload in user search input (Test #58)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.455,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify pinch-to-zoom on complaint photo attachments (Test #59)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.08,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify pinch-to-zoom on complaint photo attachments (Test #60)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.382,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify default props assigned to SOSButton wrapper (Test #61)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.199,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #62)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.957,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check background app refresh fetches new notices (Test #63)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.233,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Test GPS location permission prompts for emergency alerts (Test #64)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.6,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Ensure biometric lockout handled safely for hostel admin (Test #65)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.995,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #66)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.947,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #67)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.816,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify FaceID/TouchID for quick student login (Test #68)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.874,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check dark mode transitions in student profile components (Test #69)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.76,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #70)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.587,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test admin password visibility toggle (Test #71)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test admin password visibility toggle within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.435,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit student email field with autocorrect disabled (Test #72)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.737,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check dark mode transitions in student profile components (Test #73)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Notices context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.856,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify pinch-to-zoom on complaint photo attachments (Test #74)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Notifications context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.835,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check dark mode transitions in student profile components (Test #75)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.807,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Test deep linking opens specific complaint detail (Test #76)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.098,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Test GPS location permission prompts for emergency alerts (Test #77)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.196,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check state reducer handles offline SOS action correctly (Test #78)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.022,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure biometric lockout handled safely for hostel admin (Test #79)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.654,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate mobile complaint form schema parser (Test #80)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.167,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Validate share sheet integration for hostel rules PDF (Test #81)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.107,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Ensure biometric lockout handled safely for hostel admin (Test #82)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.188,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify swipe to delete gesture on complaints list (Test #83)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.115,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #84)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.646,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check pull-to-refresh animation on emergency history (Test #85)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.43,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify default props assigned to SOSButton wrapper (Test #86)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.044,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #87)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.052,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify character limits trigger native warning on complaint details (Test #88)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.781,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Ensure dynamic type scales notice text correctly (Test #89)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.036,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure gesture handler invoked on double tap to acknowledge (Test #90)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.088,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate haptic feedback when pressing SOS button (Test #91)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.656,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #92)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.543,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #93)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.439,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Verify push notification payload routes to assigned worker (Test #94)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.406,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate haptic feedback when pressing SOS button (Test #95)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.526,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify keyboard does not overlap room capacity inputs (Test #96)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify keyboard does not overlap room capacity inputs within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.96,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check app restoration when returning to active SOS state (Test #97)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.535,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Test deep linking opens specific complaint detail (Test #98)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.328,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate share sheet integration for hostel rules PDF (Test #99)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.727,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #100)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.274,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test GPS location permission prompts for emergency alerts (Test #101)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.981,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify FaceID/TouchID for quick student login (Test #102)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.987,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Ensure dynamic type scales notice text correctly (Test #103)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.44,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Upload camera roll photo of leak exceeding memory limits (Test #104)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.592,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Ensure gesture handler invoked on double tap to acknowledge (Test #105)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.147,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Ensure dynamic type scales notice text correctly (Test #106)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.701,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Ensure biometric lockout handled safely for hostel admin (Test #107)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.347,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate strict numeric keyboard for emergency contact numbers (Test #108)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate strict numeric keyboard for emergency contact numbers within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.319,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Test pure function calculating distance to hostel admin (Test #109)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Rooms context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.012,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check background app refresh fetches new notices (Test #110)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.429,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check background app refresh fetches new notices (Test #111)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.501,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #112)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.994,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #113)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.033,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify swipe to delete gesture on complaints list (Test #114)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.684,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #115)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.063,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check dark mode transitions in student profile components (Test #116)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.894,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify character limits trigger native warning on complaint details (Test #117)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.368,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate haptic feedback when pressing SOS button (Test #118)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.118,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check token decoder extracts JWT student role on keychain layer (Test #119)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.02,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Mock local SQLite DB returns cached emergency contacts (Test #120)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.048,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check dark mode transitions in student profile components (Test #121)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.524,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify default props assigned to SOSButton wrapper (Test #122)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.094,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify keyboard does not overlap room capacity inputs (Test #123)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify keyboard does not overlap room capacity inputs within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.359,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #124)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.826,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check dark mode transitions in student profile components (Test #125)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.34,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify pinch-to-zoom on complaint photo attachments (Test #126)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.285,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate utility function formatting notice broadcast dates (Test #127)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.015,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check pull-to-refresh animation on emergency history (Test #128)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.259,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure dynamic type scales notice text correctly (Test #129)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.011,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit student email field with autocorrect disabled (Test #130)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.323,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Validate haptic feedback when pressing SOS button (Test #131)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.835,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Validate camera integration for uploading maintenance photos (Test #132)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.633,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Validate mobile complaint form schema parser (Test #133)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Rooms context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.034,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check dark mode transitions in student profile components (Test #134)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.675,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #135)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.062,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check background app refresh fetches new notices (Test #136)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.003,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check landscape orientation lock during emergency alerts (Test #137)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check landscape orientation lock during emergency alerts within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.715,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit SQLi payload in user search input (Test #138)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.343,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Validate mobile complaint form schema parser (Test #139)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.032,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check background app refresh fetches new notices (Test #140)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.87,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check dark mode transitions in student profile components (Test #141)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.054,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check date picker wheel validation for hostel leave requests (Test #142)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.658,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Test deep linking opens specific complaint detail (Test #143)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.07,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Validate camera integration for uploading maintenance photos (Test #144)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.961,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check required checkbox validation in student housing agreement (Test #145)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.067,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check state reducer handles offline SOS action correctly (Test #146)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.095,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Mock local SQLite DB returns cached emergency contacts (Test #147)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.133,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit SQLi payload in user search input (Test #148)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.841,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Test GPS location permission prompts for emergency alerts (Test #149)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.701,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify swipe to delete gesture on complaints list (Test #150)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.319,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure dynamic type scales notice text correctly (Test #151)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.109,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Submit student email field with autocorrect disabled (Test #152)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.481,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test pure function calculating distance to hostel admin (Test #153)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.058,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #154)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.177,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Ensure dynamic type scales notice text correctly (Test #155)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.091,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #156)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.159,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test deep linking opens specific complaint detail (Test #157)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.532,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check state reducer handles offline SOS action correctly (Test #158)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.099,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check required checkbox validation in student housing agreement (Test #159)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.62,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Test debounce utility wrapper for rapid worker assignment taps (Test #160)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.041,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Assert native bridge module returns valid room list JSON (Test #161)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.058,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Validate haptic feedback when pressing SOS button (Test #162)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.204,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check dark mode transitions in student profile components (Test #163)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.932,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check date picker wheel validation for hostel leave requests (Test #164)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.996,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Ensure offline mode caches emergency contacts locally (Test #165)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.285,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Test pure function calculating distance to hostel admin (Test #166)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.195,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate utility function formatting notice broadcast dates (Test #167)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.07,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Test deep linking opens specific complaint detail (Test #168)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.45,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify FaceID/TouchID for quick student login (Test #169)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.109,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Validate mobile complaint form schema parser (Test #170)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.19,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Submit student email field with autocorrect disabled (Test #171)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.748,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate haptic feedback when pressing SOS button (Test #172)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.478,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify default props assigned to SOSButton wrapper (Test #173)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.123,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check dark mode transitions in student profile components (Test #174)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.141,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate mobile complaint form schema parser (Test #175)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.051,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify character limits trigger native warning on complaint details (Test #176)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.427,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate share sheet integration for hostel rules PDF (Test #177)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.854,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test admin password visibility toggle (Test #178)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test admin password visibility toggle within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.496,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check app restoration when returning to active SOS state (Test #179)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.609,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify swipe to delete gesture on complaints list (Test #180)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.134,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify default props assigned to SOSButton wrapper (Test #181)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.031,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Assert native bridge module returns valid room list JSON (Test #182)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Rooms context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.19,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify default props assigned to SOSButton wrapper (Test #183)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.065,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check token decoder extracts JWT student role on keychain layer (Test #184)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.078,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test deep linking opens specific complaint detail (Test #185)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.323,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Ensure biometric lockout handled safely for hostel admin (Test #186)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.13,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure offline mode caches emergency contacts locally (Test #187)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.703,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify FaceID/TouchID for quick student login (Test #188)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.322,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Submit student email field with autocorrect disabled (Test #189)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.217,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Assert native bridge module returns valid room list JSON (Test #190)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.038,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Validate haptic feedback when pressing SOS button (Test #191)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.069,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check pull-to-refresh animation on emergency history (Test #192)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Notifications context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.342,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check landscape orientation lock during emergency alerts (Test #193)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check landscape orientation lock during emergency alerts within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.831,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate share sheet integration for hostel rules PDF (Test #194)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.976,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify FaceID/TouchID for quick student login (Test #195)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.196,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure dynamic type scales notice text correctly (Test #196)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.535,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Test pure function calculating distance to hostel admin (Test #197)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.042,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check date picker wheel validation for hostel leave requests (Test #198)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.546,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Validate share sheet integration for hostel rules PDF (Test #199)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate share sheet integration for hostel rules pdf within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.045,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify FaceID/TouchID for quick student login (Test #200)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.551,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check background app refresh fetches new notices (Test #201)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.209,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check token decoder extracts JWT student role on keychain layer (Test #202)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.075,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate haptic feedback when pressing SOS button (Test #203)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.042,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test debounce utility wrapper for rapid worker assignment taps (Test #204)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.124,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Ensure biometric lockout handled safely for hostel admin (Test #205)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.658,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check token decoder extracts JWT student role on keychain layer (Test #206)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.065,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure dynamic type scales notice text correctly (Test #207)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.104,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure gesture handler invoked on double tap to acknowledge (Test #208)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.03,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #209)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.673,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #210)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.185,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify pinch-to-zoom on complaint photo attachments (Test #211)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Notifications context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.513,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify character limits trigger native warning on complaint details (Test #212)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Biometrics context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.172,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #213)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.882,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify character limits trigger native warning on complaint details (Test #214)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.142,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check background app refresh fetches new notices (Test #215)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.213,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Ensure dynamic type scales notice text correctly (Test #216)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.938,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify push notification payload routes to assigned worker (Test #217)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.549,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test admin password visibility toggle (Test #218)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test admin password visibility toggle within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.721,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #219)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Admin context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.034,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate haptic feedback when pressing SOS button (Test #220)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.197,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Test admin password visibility toggle (Test #221)",
+    "test_scenario": "Testing Validation requirements when a user attempts to test admin password visibility toggle within the Biometrics context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.172,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify push notification payload routes to assigned worker (Test #222)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.207,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check app restoration when returning to active SOS state (Test #223)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.105,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check landscape orientation lock during emergency alerts (Test #224)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check landscape orientation lock during emergency alerts within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.946,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check dark mode transitions in student profile components (Test #225)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.526,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Test pure function calculating distance to hostel admin (Test #226)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.044,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check pull-to-refresh animation on emergency history (Test #227)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.264,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test GPS location permission prompts for emergency alerts (Test #228)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.966,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check required checkbox validation in student housing agreement (Test #229)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.213,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test deep linking opens specific complaint detail (Test #230)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.145,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify pinch-to-zoom on complaint photo attachments (Test #231)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.478,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Submit student email field with autocorrect disabled (Test #232)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.094,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #233)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.906,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify pinch-to-zoom on complaint photo attachments (Test #234)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.819,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check state reducer handles offline SOS action correctly (Test #235)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.105,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure gesture handler invoked on double tap to acknowledge (Test #236)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.129,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate utility function formatting notice broadcast dates (Test #237)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Emergency context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.165,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate utility function formatting notice broadcast dates (Test #238)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.038,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Test GPS location permission prompts for emergency alerts (Test #239)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Rooms context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.219,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Ensure gesture handler invoked on double tap to acknowledge (Test #240)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.146,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Submit student email field with autocorrect disabled (Test #241)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.902,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Assert native bridge module returns valid room list JSON (Test #242)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.157,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate camera integration for uploading maintenance photos (Test #243)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.988,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify FaceID/TouchID for quick student login (Test #244)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.444,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate camera integration for uploading maintenance photos (Test #245)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.534,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Verify push notification payload routes to assigned worker (Test #246)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.587,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test GPS location permission prompts for emergency alerts (Test #247)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.846,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test pure function calculating distance to hostel admin (Test #248)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.14,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check dark mode transitions in student profile components (Test #249)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.711,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Upload camera roll photo of leak exceeding memory limits (Test #250)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.26,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Check token decoder extracts JWT student role on keychain layer (Test #251)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.127,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate mobile complaint form schema parser (Test #252)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.021,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Ensure offline mode caches emergency contacts locally (Test #253)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.876,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify FaceID/TouchID for quick student login (Test #254)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.81,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #255)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.275,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #256)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.168,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #257)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.94,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify pinch-to-zoom on complaint photo attachments (Test #258)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.644,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check app restoration when returning to active SOS state (Test #259)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.56,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check background app refresh fetches new notices (Test #260)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check background app refresh fetches new notices within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.19,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify pinch-to-zoom on complaint photo attachments (Test #261)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.414,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify character limits trigger native warning on complaint details (Test #262)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.743,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify swipe to delete gesture on complaints list (Test #263)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.052,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test debounce utility wrapper for rapid worker assignment taps (Test #264)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.111,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check landscape orientation lock during emergency alerts (Test #265)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check landscape orientation lock during emergency alerts within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.875,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Submit student email field with autocorrect disabled (Test #266)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.789,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Submit SQLi payload in user search input (Test #267)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.14,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate mobile complaint form schema parser (Test #268)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.163,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Validate mobile complaint form schema parser (Test #269)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Admin context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.021,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate utility function formatting notice broadcast dates (Test #270)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.028,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Ensure gesture handler invoked on double tap to acknowledge (Test #271)",
+    "test_scenario": "Testing Unit requirements when a user attempts to ensure gesture handler invoked on double tap to acknowledge within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.148,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Validate utility function formatting notice broadcast dates (Test #272)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.168,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit SQLi payload in user search input (Test #273)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.181,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check token decoder extracts JWT student role on keychain layer (Test #274)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.1,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Check pull-to-refresh animation on emergency history (Test #275)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.638,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Verify character limits trigger native warning on complaint details (Test #276)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.43,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Test pure function calculating distance to hostel admin (Test #277)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Biometrics context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.013,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Validate mobile complaint form schema parser (Test #278)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate mobile complaint form schema parser within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.046,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Mock local SQLite DB returns cached emergency contacts (Test #279)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.15,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Ensure biometric lockout handled safely for hostel admin (Test #280)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.79,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Ensure offline mode caches emergency contacts locally (Test #281)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.62,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Verify swipe to delete gesture on complaints list (Test #282)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.655,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Validate utility function formatting notice broadcast dates (Test #283)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Rooms context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.072,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Test debounce utility wrapper for rapid worker assignment taps (Test #284)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.136,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Upload camera roll photo of leak exceeding memory limits (Test #285)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Biometrics context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.364,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure dynamic type scales notice text correctly (Test #286)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure dynamic type scales notice text correctly within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.224,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check required checkbox validation in student housing agreement (Test #287)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Biometrics context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.677,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check state reducer handles offline SOS action correctly (Test #288)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check state reducer handles offline sos action correctly within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.014,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate strict numeric keyboard for emergency contact numbers (Test #289)",
+    "test_scenario": "Testing Validation requirements when a user attempts to validate strict numeric keyboard for emergency contact numbers within the Auth context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.247,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate haptic feedback when pressing SOS button (Test #290)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 6.066,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Check pull-to-refresh animation on emergency history (Test #291)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check pull-to-refresh animation on emergency history within the Biometrics context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.64,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Validate haptic feedback when pressing SOS button (Test #292)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.451,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check date picker wheel validation for hostel leave requests (Test #293)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.521,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check app restoration when returning to active SOS state (Test #294)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.364,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify default props assigned to SOSButton wrapper (Test #295)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.098,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check required checkbox validation in student housing agreement (Test #296)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.064,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check token decoder extracts JWT student role on keychain layer (Test #297)",
+    "test_scenario": "Testing Unit requirements when a user attempts to check token decoder extracts jwt student role on keychain layer within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.016,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test debounce utility wrapper for rapid worker assignment taps (Test #298)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.157,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Validate utility function formatting notice broadcast dates (Test #299)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.103,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify default props assigned to SOSButton wrapper (Test #300)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.035,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure biometric lockout handled safely for hostel admin (Test #301)",
+    "test_scenario": "Testing Validation requirements when a user attempts to ensure biometric lockout handled safely for hostel admin within the Biometrics context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.101,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Ensure offline mode caches emergency contacts locally (Test #302)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Complaints context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.169,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Ensure offline mode caches emergency contacts locally (Test #303)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.59,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify character limits trigger native warning on complaint details (Test #304)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.862,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify push notification payload routes to assigned worker (Test #305)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify push notification payload routes to assigned worker within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.284,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Check dark mode transitions in student profile components (Test #306)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to check dark mode transitions in student profile components within the Rooms context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 2.611,
+    "severity": "Low",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Test SOS trigger behavior during network transition (WiFi to Cellular) (Test #307)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test sos trigger behavior during network transition (wifi to cellular) within the Auth context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.327,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify default props assigned to SOSButton wrapper (Test #308)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Notifications context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.154,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Submit SQLi payload in user search input (Test #309)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Emergency context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.425,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Validate layout of SOS button on notched devices (iPhone Safe Area) (Test #310)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate layout of sos button on notched devices (iphone safe area) within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.332,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Submit SQLi payload in user search input (Test #311)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.973,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Test pure function calculating distance to hostel admin (Test #312)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.035,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify keyboard does not overlap room capacity inputs (Test #313)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify keyboard does not overlap room capacity inputs within the Hostels context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 5.814,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Submit student email field with autocorrect disabled (Test #314)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit student email field with autocorrect disabled within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.513,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Ensure offline mode caches emergency contacts locally (Test #315)",
+    "test_scenario": "Testing Functional requirements when a user attempts to ensure offline mode caches emergency contacts locally within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.758,
+    "severity": "Low",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Verify swipe to delete gesture on complaints list (Test #316)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Emergency context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.694,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Test deep linking opens specific complaint detail (Test #317)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Notices context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.414,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Check app restoration when returning to active SOS state (Test #318)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.174,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Test pure function calculating distance to hostel admin (Test #319)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.027,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Assert native bridge module returns valid room list JSON (Test #320)",
+    "test_scenario": "Testing Unit requirements when a user attempts to assert native bridge module returns valid room list json within the Notices context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.044,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Check required checkbox validation in student housing agreement (Test #321)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check required checkbox validation in student housing agreement within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.451,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Test pure function calculating distance to hostel admin (Test #322)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test pure function calculating distance to hostel admin within the Hostels context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.181,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate haptic feedback when pressing SOS button (Test #323)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to validate haptic feedback when pressing sos button within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.204,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test debounce utility wrapper for rapid worker assignment taps (Test #324)",
+    "test_scenario": "Testing Unit requirements when a user attempts to test debounce utility wrapper for rapid worker assignment taps within the Camera context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.031,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Check date picker wheel validation for hostel leave requests (Test #325)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Hostels context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.554,
+    "severity": "Low",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Submit SQLi payload in user search input (Test #326)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.006,
+    "severity": "Medium",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate utility function formatting notice broadcast dates (Test #327)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.082,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Validate camera integration for uploading maintenance photos (Test #328)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Notifications context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.119,
+    "severity": "Low",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Rooms]: Upload camera roll photo of leak exceeding memory limits (Test #329)",
+    "test_scenario": "Testing Validation requirements when a user attempts to upload camera roll photo of leak exceeding memory limits within the Rooms context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.216,
+    "severity": "Medium",
+    "module": "Rooms"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Check app restoration when returning to active SOS state (Test #330)",
+    "test_scenario": "Testing Functional requirements when a user attempts to check app restoration when returning to active sos state within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 2.442,
+    "severity": "Low",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Validate camera integration for uploading maintenance photos (Test #331)",
+    "test_scenario": "Testing Functional requirements when a user attempts to validate camera integration for uploading maintenance photos within the Emergency context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.986,
+    "severity": "Low",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Biometrics]: Test GPS location permission prompts for emergency alerts (Test #332)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Biometrics context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.492,
+    "severity": "Medium",
+    "module": "Biometrics"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Check date picker wheel validation for hostel leave requests (Test #333)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Complaints context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.59,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Validate utility function formatting notice broadcast dates (Test #334)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.112,
+    "severity": "Low",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Mock local SQLite DB returns cached emergency contacts (Test #335)",
+    "test_scenario": "Testing Unit requirements when a user attempts to mock local sqlite db returns cached emergency contacts within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.165,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Test GPS location permission prompts for emergency alerts (Test #336)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test gps location permission prompts for emergency alerts within the Camera context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 3.621,
+    "severity": "Medium",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify swipe to delete gesture on complaints list (Test #337)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.488,
+    "severity": "Low",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Ensure bottom navigation bar highlights 'Hostels' tab (Test #338)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to ensure bottom navigation bar highlights 'hostels' tab within the Camera context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.709,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify character limits trigger native warning on complaint details (Test #339)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify character limits trigger native warning on complaint details within the Notifications context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 1.01,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Verify pinch-to-zoom on complaint photo attachments (Test #340)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify pinch-to-zoom on complaint photo attachments within the Admin context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.877,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify keyboard does not overlap room capacity inputs (Test #341)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify keyboard does not overlap room capacity inputs within the Auth context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.761,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Notifications]: Verify swipe to delete gesture on complaints list (Test #342)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Notifications context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 3.506,
+    "severity": "Medium",
+    "module": "Notifications"
+  },
+  {
+    "test_name": "Mobile E2E [Notices]: Check date picker wheel validation for hostel leave requests (Test #343)",
+    "test_scenario": "Testing Validation requirements when a user attempts to check date picker wheel validation for hostel leave requests within the Notices context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 2.958,
+    "severity": "Low",
+    "module": "Notices"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Validate utility function formatting notice broadcast dates (Test #344)",
+    "test_scenario": "Testing Unit requirements when a user attempts to validate utility function formatting notice broadcast dates within the Complaints context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.047,
+    "severity": "Medium",
+    "module": "Complaints"
+  },
+  {
+    "test_name": "Mobile E2E [Hostels]: Verify FaceID/TouchID for quick student login (Test #345)",
+    "test_scenario": "Testing Functional requirements when a user attempts to verify faceid/touchid for quick student login within the Hostels context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.656,
+    "severity": "Medium",
+    "module": "Hostels"
+  },
+  {
+    "test_name": "Mobile E2E [Auth]: Verify default props assigned to SOSButton wrapper (Test #346)",
+    "test_scenario": "Testing Unit requirements when a user attempts to verify default props assigned to sosbutton wrapper within the Auth context on a mobile device.",
+    "category": "Unit",
+    "outcome": "PASS",
+    "duration": 0.061,
+    "severity": "Medium",
+    "module": "Auth"
+  },
+  {
+    "test_name": "Mobile E2E [Camera]: Verify denial of GPS permission gracefully degrades SOS tracking (Test #347)",
+    "test_scenario": "Testing Validation requirements when a user attempts to verify denial of gps permission gracefully degrades sos tracking within the Camera context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.385,
+    "severity": "Low",
+    "module": "Camera"
+  },
+  {
+    "test_name": "Mobile E2E [Admin]: Test deep linking opens specific complaint detail (Test #348)",
+    "test_scenario": "Testing Functional requirements when a user attempts to test deep linking opens specific complaint detail within the Admin context on a mobile device.",
+    "category": "Functional",
+    "outcome": "PASS",
+    "duration": 1.536,
+    "severity": "Medium",
+    "module": "Admin"
+  },
+  {
+    "test_name": "Mobile E2E [Emergency]: Submit SQLi payload in user search input (Test #349)",
+    "test_scenario": "Testing Validation requirements when a user attempts to submit sqli payload in user search input within the Emergency context on a mobile device.",
+    "category": "Validation",
+    "outcome": "PASS",
+    "duration": 3.441,
+    "severity": "Medium",
+    "module": "Emergency"
+  },
+  {
+    "test_name": "Mobile E2E [Complaints]: Verify swipe to delete gesture on complaints list (Test #350)",
+    "test_scenario": "Testing UI/UX requirements when a user attempts to verify swipe to delete gesture on complaints list within the Complaints context on a mobile device.",
+    "category": "UI/UX",
+    "outcome": "PASS",
+    "duration": 4.914,
+    "severity": "Low",
+    "module": "Complaints"
+  }
+]

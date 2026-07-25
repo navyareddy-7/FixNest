@@ -1,0 +1,19 @@
+{
+    "baseUrl": "http://localhost:8000",
+    "super_admin": {
+        "email": "admin@gmail.com",
+        "password": "pass123"
+    },
+    "hostel_admin": {
+        "email": "wardenk@gmail.com",
+        "password": "pass123"
+    },
+    "student": {
+        "email": "harsha@gmail.com",
+        "password": "pass123"
+    },
+    "worker": {
+        "email": "staff1@gmail.com",
+        "password": "pass123"
+    }
+}
