@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 from app.api import deps
 from app.models.notice import Notice
 from app.models.user import User
+from app.models.hostel import Hostel
 from app.schemas.notice import NoticeResponse, NoticeCreate
 
 router = APIRouter()
@@ -31,16 +32,29 @@ def create_notice(
     """
     Create a new notice alert (Admins only).
     """
-    db_notice = Notice(
-        title=notice_in.title,
-        content=notice_in.content,
-        hostel_name=notice_in.hostel_name,
-        created_by_id=current_admin.id
-    )
-    db.add(db_notice)
-    db.commit()
-    db.refresh(db_notice)
-    return db_notice
+    hostel_id = None
+    if notice_in.hostel_name:
+        hostel = db.query(Hostel).filter(Hostel.name == notice_in.hostel_name).first()
+        if hostel:
+            hostel_id = hostel.id
+        else:
+            raise HTTPException(status_code=400, detail="Hostel not found")
+
+    try:
+        db_notice = Notice(
+            title=notice_in.title,
+            content=notice_in.content,
+            hostel_id=hostel_id,
+            created_by_id=current_admin.id
+        )
+        db.add(db_notice)
+        db.commit()
+        db.refresh(db_notice)
+        return db_notice
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(e))
 
 @router.delete("/{id}")
 def delete_notice(

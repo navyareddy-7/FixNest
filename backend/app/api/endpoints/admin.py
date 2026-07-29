@@ -513,14 +513,14 @@ async def assign_complaint(
             send_expo_push_notification,
             worker.push_token,
             "New Task Assigned",
-            f"You have been assigned to: Room ID {complaint.room_id} - {complaint.title}",
+            f"You have a work to complete: Room ID {complaint.room_id} - {complaint.title}",
             {"complaint_id": complaint.id}
         )
     notif_worker = NotificationCreate(
         recipient_user_id=worker.id,
         sender_user_id=current_admin.id,
         title="New Task Assigned",
-        message=f"You have been assigned to: Room ID {complaint.room_id} - {complaint.title}",
+        message=f"You have a work to complete: Room ID {complaint.room_id} - {complaint.title}",
         type="assignment",
         reference_id=complaint.id,
         reference_type="complaint"

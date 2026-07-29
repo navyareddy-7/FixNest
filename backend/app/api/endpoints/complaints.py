@@ -242,8 +242,8 @@ async def update_complaint_status(
 
     # Trigger push notification to student
     student = db.query(User).filter(User.id == complaint.student_id).first()
+    status_readable = new_status.replace("_", " ").title()
     if student:
-        status_readable = new_status.replace("_", " ").title()
         if student.push_token:
             background_tasks.add_task(
                 send_expo_push_notification,
@@ -264,6 +264,34 @@ async def update_complaint_status(
             reference_type="complaint"
         )
         background_tasks.add_task(create_notification, db, notif)
+
+    if new_status == "resolved":
+        admins = db.query(User).join(Role, User.role_id == Role.id).filter(
+            User.status == "active",
+            or_(
+                Role.name == "super_admin",
+                and_(Role.name == "hostel_admin", User.hostel_id == complaint.hostel_id)
+            )
+        ).all()
+        for admin in admins:
+            if admin.push_token:
+                background_tasks.add_task(
+                    send_expo_push_notification,
+                    admin.push_token,
+                    "Complaint Resolved",
+                    f"Complaint '{complaint.title}' has been marked as resolved by {current_user.full_name}.",
+                    {"complaint_id": complaint.id}
+                )
+            notif_admin = NotificationCreate(
+                recipient_user_id=admin.id,
+                sender_user_id=current_user.id,
+                title="Complaint Resolved",
+                message=f"Complaint '{complaint.title}' has been marked as resolved by {current_user.full_name}.",
+                type="status_update",
+                reference_id=complaint.id,
+                reference_type="complaint"
+            )
+            background_tasks.add_task(create_notification, db, notif_admin)
 
     return complaint
 
