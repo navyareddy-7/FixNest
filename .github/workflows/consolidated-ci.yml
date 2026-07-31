@@ -76,7 +76,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: security-results
-          path: backend/automated_tests/report.json
+          path: |
+            backend/automated_tests/report.json
+            backend/automated_tests/dast_report.xlsx
           retention-days: 1
 
   performance-load-test:
@@ -133,15 +135,17 @@ jobs:
       - name: Move artifacts to correct location
         run: |
           mkdir -p backend/automated_tests
-          # Move JSONs
+          # Move JSONs and Excel
           cp downloaded_artifacts/selenium-results/*.json backend/automated_tests/ || true
           cp downloaded_artifacts/appium-results/*.json backend/automated_tests/ || true
           cp downloaded_artifacts/security-results/*.json backend/automated_tests/ || true
+          cp downloaded_artifacts/security-results/*.xlsx backend/automated_tests/ || true
           
           # Prepare unified Excel download folder
           mkdir -p Excel-Test-Reports
           cp downloaded_artifacts/selenium-results/*.xlsx Excel-Test-Reports/ || true
           cp downloaded_artifacts/appium-results/*.xlsx Excel-Test-Reports/ || true
+          cp downloaded_artifacts/security-results/*.xlsx Excel-Test-Reports/ || true
           cp downloaded_artifacts/load-test-results/*.xlsx Excel-Test-Reports/ || true
           
       - name: Generate HTML Reports
