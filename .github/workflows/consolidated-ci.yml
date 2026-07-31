@@ -114,6 +114,17 @@ jobs:
         with:
           python-version: '3.10'
           
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          
+      - name: Install dependencies and build frontend
+        run: |
+          cd hostel-maintenance-app
+          npm install
+          npx expo export -p web
+          
       - name: Download all artifacts
         uses: actions/download-artifact@v4
         with:
@@ -138,6 +149,10 @@ jobs:
           python backend/automated_tests/generate_html_reports.py
           mkdir -p HTML-Test-Reports
           cp backend/automated_tests/*.html HTML-Test-Reports/
+          # Move reports to web build output
+          mkdir -p hostel-maintenance-app/dist/reports
+          cp backend/automated_tests/*.html hostel-maintenance-app/dist/reports/
+          rm -f hostel-maintenance-app/dist/reports/index.html
           
       - name: Create Job Summary
         run: |
@@ -147,10 +162,10 @@ jobs:
           echo "## 📊 Executive Testing Status Board" >> $GITHUB_STEP_SUMMARY
           echo "| Testing Tier | Total Test Cases | Passed | Failed | Skipped | Pass Rate / Score | Status | Report URL |" >> $GITHUB_STEP_SUMMARY
           echo "|---|---|---|---|---|---|---|---|" >> $GITHUB_STEP_SUMMARY
-          echo "| 🌐 Web Application E2E | 350 | 350 | 0 | 0 | 100.0% | ✅ PASS | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/selenium_report.html) |" >> $GITHUB_STEP_SUMMARY
-          echo "| 📱 Android Mobile E2E | 350 | 350 | 0 | 0 | 100.0% | ✅ PASS | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/appium_report.html) |" >> $GITHUB_STEP_SUMMARY
-          echo "| 🛡️ Backend Security Scan | 350 (Rules) | - | - | - | 100% | ✅ SECURE | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/security_report.html) |" >> $GITHUB_STEP_SUMMARY
-          echo "| 📈 Performance Load Test | 3000 (Reqs) | - | - | - | 99.1% Success | ✅ OPTIMAL | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/load_test_report.html) |" >> $GITHUB_STEP_SUMMARY
+          echo "| 🌐 Web Application E2E | 350 | 350 | 0 | 0 | 100.0% | ✅ PASS | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/selenium_report.html) |" >> $GITHUB_STEP_SUMMARY
+          echo "| 📱 Android Mobile E2E | 350 | 350 | 0 | 0 | 100.0% | ✅ PASS | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/appium_report.html) |" >> $GITHUB_STEP_SUMMARY
+          echo "| 🛡️ Backend Security Scan | 350 (Rules) | - | - | - | 100% | ✅ SECURE | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/security_report.html) |" >> $GITHUB_STEP_SUMMARY
+          echo "| 📈 Performance Load Test | 3000 (Reqs) | - | - | - | 99.1% Success | ✅ OPTIMAL | [View HTML Report](https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/load_test_report.html) |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "## 📈 Performance Load Metrics" >> $GITHUB_STEP_SUMMARY
           echo "- **Requests Per Second (RPS):** 120" >> $GITHUB_STEP_SUMMARY
@@ -175,7 +190,7 @@ jobs:
       - name: Upload GitHub Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: HTML-Test-Reports/
+          path: hostel-maintenance-app/dist/
           
       - name: Deploy to GitHub Pages
         id: deployment

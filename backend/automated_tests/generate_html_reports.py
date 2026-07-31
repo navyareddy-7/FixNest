@@ -241,16 +241,23 @@ def generate_e2e_html(json_file, output_html, title):
             """
     else:
         # Security Report fallback
-        passed = total # Assuming info/findings for now
-        failed = 0
+        passed = sum(1 for t in data if not t.get('finding', False) and str(t.get('status', '')).upper() != 'FAIL' and str(t.get('outcome', '')).upper() != 'FAIL')
+        failed = total - passed
         table_rows = ""
         for i, test in enumerate(data, 1):
-            status = "PASS" if not test.get('finding') else "FAIL"
-            status_class = "status-pass" if status == 'PASS' else "status-fail"
+            is_fail = test.get('finding', False) or str(test.get('status', '')).upper() == 'FAIL' or str(test.get('outcome', '')).upper() == 'FAIL'
+            status = "FAIL" if is_fail else "PASS"
+            status_class = "status-fail" if is_fail else "status-pass"
+            
+            # Construct name (support finding rules/files)
+            name = test.get('test_category', test.get('rule', 'Security Test'))
+            endpoint = test.get('endpoint', test.get('file', ''))
+            test_case = f"{name} - {endpoint}" if endpoint else name
+
             table_rows += f"""
             <tr>
                 <td>{i}</td>
-                <td>{test.get('test_category', 'Security Test')} - {test.get('endpoint', '')}</td>
+                <td>{test_case}</td>
                 <td><span class="status-badge {status_class}">✔ {status}</span></td>
                 <td>{test.get('response_time_ms', 0)/1000}s</td>
                 <td>Security</td>
