@@ -1,0 +1,8 @@
+# Ignore temp Excel files
+~$*.xlsx
+*.xlsx
+# Ignore Firebase credential files
+*-firebase-adminsdk-*.json
+# Ignore node_modules
+node_modules/
+.expo/

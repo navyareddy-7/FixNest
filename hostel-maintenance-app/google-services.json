@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69840762432",
+    "project_id": "fixnest-1c14b",
+    "storage_bucket": "fixnest-1c14b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69840762432:android:0eb3b0b17b8dc5a0ca91a5",
+        "android_client_info": {
+          "package_name": "com.fixnest.hostelmaintenanceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHyLknJ8kAF7MkQ0VM8gw8Iiuk8nd1iec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

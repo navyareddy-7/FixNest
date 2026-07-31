@@ -591,41 +591,35 @@ def get_analytics(
         category_map[cat_name] = count
 
     # 3. Worker Workload (Active tasks assigned)
-    active_worker_query = db.query(User.id, User.full_name, func.count(Complaint.id)).join(Complaint, Complaint.worker_id == User.id).filter(User.role_id == db.query(Role.id).filter(Role.name == "worker").scalar(), Complaint.status != "resolved")
-    if is_hostel_admin:
-         active_worker_query = active_worker_query.filter(User.hostel_id == hostel_id)
-    active_worker_tasks = active_worker_query.group_by(User.id, User.full_name).all()
-     
-    workload = []
-    for w_id, w_name, count in active_worker_tasks:
-        workload.append({
-            "worker_id": w_id,
-            "worker_name": w_name,
-            "active_tasks": count
-        })
-
-    # Ensure workers with 0 tasks are also included
     all_workers_query = db.query(User).filter(User.role_id == db.query(Role.id).filter(Role.name == "worker").scalar(), User.status == "active")
     if is_hostel_admin:
         all_workers_query = all_workers_query.filter(User.hostel_id == hostel_id)
     all_workers = all_workers_query.all()
     
-    workload_worker_ids = [w["worker_id"] for w in workload]
+    workload = []
     for worker in all_workers:
-        if worker.id not in workload_worker_ids:
-            workload.append({
-                "worker_id": worker.id,
-                "worker_name": worker.full_name,
-                "active_tasks": 0
-            })
+        pending = db.query(func.count(Complaint.id)).filter(Complaint.worker_id == worker.id, Complaint.status != "resolved").scalar() or 0
+        solved = db.query(func.count(Complaint.id)).filter(Complaint.worker_id == worker.id, Complaint.status == "resolved").scalar() or 0
+        
+        avg_res_time = db.query(func.avg(func.extract("epoch", Complaint.updated_at - Complaint.created_at)) / 3600).filter(Complaint.worker_id == worker.id, Complaint.status == "resolved").scalar()
+        avg_res_hours = round(float(avg_res_time), 1) if avg_res_time is not None else 0.0
+        
+        workload.append({
+            "worker_id": worker.id,
+            "worker_name": worker.full_name,
+            "active_tasks": pending,
+            "pending_tasks": pending,
+            "solved_tasks": solved,
+            "average_resolution_hours": avg_res_hours
+        })
 
-    # Calculate average resolution time dynamically
-    avg_res_query = db.query(func.avg(func.extract("epoch", Complaint.updated_at - Complaint.created_at)) / 3600).filter(Complaint.status == "resolved")
+    # Calculate global average resolution time dynamically
+    global_avg_res_query = db.query(func.avg(func.extract("epoch", Complaint.updated_at - Complaint.created_at)) / 3600).filter(Complaint.status == "resolved")
     if is_hostel_admin:
-        avg_res_query = avg_res_query.filter(Complaint.hostel_id == hostel_id)
-    avg_res_time = avg_res_query.scalar()
+        global_avg_res_query = global_avg_res_query.filter(Complaint.hostel_id == hostel_id)
+    global_avg_res_time = global_avg_res_query.scalar()
     
-    average_hours = round(float(avg_res_time), 1) if avg_res_time is not None else 0.0
+    average_hours = round(float(global_avg_res_time), 1) if global_avg_res_time is not None else 0.0
 
     # Calculate SLA Compliance (Resolved within 48 hours)
     total_res_query = db.query(func.count(Complaint.id)).filter(Complaint.status == "resolved")
@@ -641,20 +635,29 @@ def get_analytics(
     sla_compliance = round((compliant_resolved / total_resolved) * 100, 1) if total_resolved > 0 else 100.0
 
     # Hostel Breakdown (Problems vs Solved)
+    # Ensure all hostels are included, even if they have 0 complaints
+    hostel_query = db.query(Hostel)
+    if is_hostel_admin:
+        hostel_query = hostel_query.filter(Hostel.id == hostel_id)
+    all_hostels = hostel_query.all()
+    
+    hostel_metrics_map = {}
+    for h in all_hostels:
+        hostel_metrics_map[h.id] = {"name": h.name, "problems": 0, "solved": 0}
+
     hostel_stats_query = db.query(Hostel.id, Hostel.name, Complaint.status, func.count(Complaint.id)).join(Complaint, Complaint.hostel_id == Hostel.id)
     if is_hostel_admin:
         hostel_stats_query = hostel_stats_query.filter(Hostel.id == hostel_id)
     hostel_stats = hostel_stats_query.group_by(Hostel.id, Hostel.name, Complaint.status).all()
 
-    hostel_metrics = {}
     for h_id, h_name, status, count in hostel_stats:
-        if h_id not in hostel_metrics:
-            hostel_metrics[h_id] = {"name": h_name, "problems": 0, "solved": 0}
+        if h_id not in hostel_metrics_map:
+            hostel_metrics_map[h_id] = {"name": h_name, "problems": 0, "solved": 0}
         
         if status in ["pending", "in_progress"]:
-            hostel_metrics[h_id]["problems"] += count
+            hostel_metrics_map[h_id]["problems"] += count
         elif status == "resolved":
-            hostel_metrics[h_id]["solved"] += count
+            hostel_metrics_map[h_id]["solved"] += count
 
     return {
         "status_metrics": status_map,
@@ -662,5 +665,5 @@ def get_analytics(
         "worker_workload": workload,
         "average_resolution_hours": average_hours,
         "sla_compliance": sla_compliance,
-        "hostel_metrics": list(hostel_metrics.values())
+        "hostel_metrics": list(hostel_metrics_map.values())
     }
