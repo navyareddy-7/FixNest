@@ -150,6 +150,7 @@ jobs:
           
       - name: Generate HTML Reports
         run: |
+          pip install openpyxl
           python backend/automated_tests/generate_html_reports.py
           mkdir -p HTML-Test-Reports
           cp backend/automated_tests/*.html HTML-Test-Reports/
