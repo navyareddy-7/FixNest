@@ -14,6 +14,9 @@ from app.core import security
 from app.utils.notifications import send_expo_push_notification
 from app.services.notification import create_notification
 from app.schemas.notification import NotificationCreate
+from app.models.feedback import Feedback
+from app.models.alert import Alert
+from app.schemas.alert import AlertResponse, AlertUpdate
 
 router = APIRouter()
 
@@ -667,3 +670,96 @@ def get_analytics(
         "sla_compliance": sla_compliance,
         "hostel_metrics": list(hostel_metrics_map.values())
     }
+
+@router.get("/sentiment-stats")
+def get_sentiment_stats(
+    db: Session = Depends(deps.get_db),
+    current_admin: User = Depends(deps.get_current_active_admin)
+) -> Any:
+    """
+    Get overall sentiment statistics from student feedback.
+    """
+    total = db.query(Feedback).count()
+    if total == 0:
+        return {
+            "positive": 0, "neutral": 0, "negative": 0,
+            "positive_percentage": 0, "neutral_percentage": 0, "negative_percentage": 0
+        }
+        
+    positive = db.query(Feedback).filter(Feedback.student_sentiment == "Positive").count()
+    neutral = db.query(Feedback).filter(Feedback.student_sentiment == "Neutral").count()
+    negative = db.query(Feedback).filter(Feedback.student_sentiment == "Negative").count()
+    
+    return {
+        "positive": positive,
+        "neutral": neutral,
+        "negative": negative,
+        "positive_percentage": round((positive / total) * 100) if total else 0,
+        "neutral_percentage": round((neutral / total) * 100) if total else 0,
+        "negative_percentage": round((negative / total) * 100) if total else 0
+    }
+
+@router.get("/worker-sentiment")
+def get_worker_sentiment(
+    db: Session = Depends(deps.get_db),
+    current_admin: User = Depends(deps.get_current_active_admin)
+) -> Any:
+    """
+    Get worker-wise sentiment summary.
+    """
+    workers = db.query(User).filter(
+        User.role_id == db.query(Role.id).filter(Role.name == "worker").scalar(),
+        User.status == "active"
+    ).all()
+    
+    results = []
+    for worker in workers:
+        total = db.query(Feedback).filter(Feedback.worker_id == worker.id).count()
+        positive = db.query(Feedback).filter(Feedback.worker_id == worker.id, Feedback.student_sentiment == "Positive").count()
+        neutral = db.query(Feedback).filter(Feedback.worker_id == worker.id, Feedback.student_sentiment == "Neutral").count()
+        negative = db.query(Feedback).filter(Feedback.worker_id == worker.id, Feedback.student_sentiment == "Negative").count()
+        
+        overall_score = round((positive / total) * 100) if total > 0 else 0
+        
+        results.append({
+            "worker_id": worker.id,
+            "worker_name": worker.full_name,
+            "positive": positive,
+            "neutral": neutral,
+            "negative": negative,
+            "overall_score": overall_score
+        })
+        
+    # Sort by overall score descending
+    results.sort(key=lambda x: x["overall_score"], reverse=True)
+    return results
+
+@router.get("/alerts", response_model=List[AlertResponse])
+def get_alerts(
+    db: Session = Depends(deps.get_db),
+    current_admin: User = Depends(deps.get_current_active_admin)
+) -> Any:
+    """
+    Get all recent alerts.
+    """
+    alerts = db.query(Alert).order_by(Alert.created_at.desc()).limit(50).all()
+    return alerts
+
+@router.patch("/alerts/{id}/read", response_model=AlertResponse)
+def read_alert(
+    id: int,
+    db: Session = Depends(deps.get_db),
+    current_admin: User = Depends(deps.get_current_active_admin)
+) -> Any:
+    """
+    Mark an alert as read.
+    """
+    alert = db.query(Alert).filter(Alert.id == id).first()
+    if not alert:
+        raise HTTPException(status_code=404, detail="Alert not found")
+        
+    alert.is_read = True
+    db.add(alert)
+    db.commit()
+    db.refresh(alert)
+    return alert

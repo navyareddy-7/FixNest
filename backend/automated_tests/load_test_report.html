@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixNest Load Test Report</title>
+    <style>
+        body { background-color: #0f111a; color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; padding: 40px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header-banner { background: linear-gradient(135deg, #3b82f6, #2563eb); border-radius: 12px; padding: 40px; text-align: center; margin-bottom: 30px; }
+        .header-banner h1 { margin: 0 0 10px 0; font-size: 32px; }
+        .header-banner p { margin: 0; font-size: 14px; opacity: 0.9; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 30px; }
+        .metric-card { background-color: #1a1d27; border-radius: 10px; padding: 25px; text-align: center; }
+        .metric-value { font-size: 36px; font-weight: bold; margin-bottom: 5px; }
+        .metric-label { font-size: 12px; text-transform: uppercase; color: #8b949e; }
+        .details-panel { background-color: #1a1d27; border-radius: 10px; padding: 30px; }
+        .details-panel h2 { margin-top: 0; font-size: 20px; margin-bottom: 20px; }
+        .detail-row { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid #2d313f; }
+        .detail-row:last-child { border-bottom: none; }
+        .text-blue { color: #60a5fa; }
+        .text-teal { color: #2dd4bf; }
+        .text-green { color: #34d399; }
+        .text-red { color: #ef4444; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-banner">
+            <h1>📈 FixNest Load Test Report</h1>
+            <p>Target: https://fixnest.production • Date: 2026-07-31 10:06:45 UTC</p>
+        </div>
+        
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value text-blue">120</div>
+                <div class="metric-label">RPS (Reqs/Sec)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value text-teal">250.0ms</div>
+                <div class="metric-label">Avg Response Time</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value text-green">99.1%</div>
+                <div class="metric-label">Success Percentage</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value text-red">0.9%</div>
+                <div class="metric-label">Error Percentage</div>
+            </div>
+        </div>
+
+        <div class="details-panel">
+            <h2>Performance Details</h2>
+            <div class="detail-row"><span>Virtual Users (VUs)</span><strong>100</strong></div>
+            <div class="detail-row"><span>Duration</span><strong>60s</strong></div>
+            <div class="detail-row"><span>Total Requests Sent</span><strong>7200</strong></div>
+            <div class="detail-row"><span>Minimum Response Time</span><strong>50.0ms</strong></div>
+            <div class="detail-row"><span>Maximum Response Time</span><strong>4500.0ms</strong></div>
+        </div>
+    </div>
+</body>
+</html>

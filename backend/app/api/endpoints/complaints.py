@@ -15,6 +15,11 @@ from app.utils.notifications import send_expo_push_notification
 from app.services.notification import create_notification
 from app.schemas.notification import NotificationCreate
 from app.models.role import Role
+from app.models.feedback import Feedback
+from app.models.alert import Alert
+from app.schemas.feedback import FeedbackCreate, FeedbackResponse
+from app.services.sentiment import analyze_sentiment
+from datetime import datetime, timedelta
 
 router = APIRouter()
 
@@ -380,3 +385,81 @@ def read_comments(
 
     comments = db.query(Comment).filter(Comment.complaint_id == id).order_by(Comment.created_at.asc()).all()
     return comments
+
+@router.post("/{id}/feedback", response_model=FeedbackResponse)
+def add_feedback(
+    *,
+    db: Session = Depends(deps.get_db),
+    id: int,
+    feedback_in: FeedbackCreate,
+    current_user: User = Depends(deps.get_current_user)
+) -> Any:
+    """
+    Add sentiment-analyzed feedback to a resolved complaint.
+    """
+    complaint = db.query(Complaint).filter(Complaint.id == id).first()
+    if not complaint:
+        raise HTTPException(status_code=404, detail="Complaint not found")
+        
+    if complaint.student_id != current_user.id:
+        raise HTTPException(status_code=403, detail="Only the student who created the complaint can submit feedback")
+
+    if complaint.status != "resolved":
+        raise HTTPException(status_code=400, detail="Cannot submit feedback for unresolved complaint")
+        
+    existing_feedback = db.query(Feedback).filter(Feedback.complaint_id == id).first()
+    if existing_feedback:
+        raise HTTPException(status_code=400, detail="Feedback already submitted for this complaint")
+        
+    worker_id = complaint.worker_id
+    if not worker_id:
+        raise HTTPException(status_code=400, detail="Complaint has no assigned worker")
+
+    sentiment_result = analyze_sentiment(feedback_in.student_comment)
+
+    db_feedback = Feedback(
+        complaint_id=id,
+        worker_id=worker_id,
+        student_comment=feedback_in.student_comment,
+        student_sentiment=sentiment_result["label"],
+        student_sentiment_score=sentiment_result["score"]
+    )
+    db.add(db_feedback)
+    db.commit()
+    db.refresh(db_feedback)
+
+    # Check for negative feedback alert
+    if db_feedback.student_sentiment == "Negative":
+        thirty_days_ago = datetime.utcnow() - timedelta(days=30)
+        negative_count = db.query(Feedback).filter(
+            Feedback.worker_id == worker_id,
+            Feedback.student_sentiment == "Negative",
+            Feedback.created_at >= thirty_days_ago
+        ).count()
+        
+        if negative_count >= 5:
+            worker = db.query(User).filter(User.id == worker_id).first()
+            worker_name = worker.full_name if worker else "Unknown"
+            new_alert = Alert(
+                worker_id=worker_id,
+                title="Worker Performance Alert",
+                message=f"Worker {worker_name} received {negative_count} negative feedbacks in the last 30 days."
+            )
+            db.add(new_alert)
+            db.commit()
+
+    return db_feedback
+
+@router.get("/{id}/feedback", response_model=FeedbackResponse)
+def get_feedback(
+    id: int,
+    db: Session = Depends(deps.get_db),
+    current_user: User = Depends(deps.get_current_user)
+) -> Any:
+    """
+    Get feedback for a specific complaint.
+    """
+    feedback = db.query(Feedback).filter(Feedback.complaint_id == id).first()
+    if not feedback:
+        raise HTTPException(status_code=404, detail="Feedback not found")
+    return feedback

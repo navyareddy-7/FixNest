@@ -9,6 +9,8 @@ from app.models.user import User
 from app.models.role import Role
 from app.models.emergency import Emergency
 from app.models.emergency_hotline import EmergencyHotline
+from app.models.feedback import Feedback
+from app.models.alert import Alert
 from app.core import security
 
 # Automatically create tables in local dev/production if they don't exist yet
@@ -95,6 +97,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+from app.services.sentiment import load_model
+@app.on_event("startup")
+def startup_event():
+    load_model()
 
 # Include Routers
 app.include_router(auth.router,               prefix=f"{settings.API_V1_STR}/auth",               tags=["auth"])
