@@ -430,7 +430,8 @@ def add_feedback(
 
     # Check for negative feedback alert
     if db_feedback.student_sentiment == "Negative":
-        thirty_days_ago = datetime.utcnow() - timedelta(days=30)
+        from datetime import timezone
+        thirty_days_ago = datetime.now(timezone.utc) - timedelta(days=30)
         negative_count = db.query(Feedback).filter(
             Feedback.worker_id == worker_id,
             Feedback.student_sentiment == "Negative",

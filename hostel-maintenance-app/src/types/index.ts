@@ -163,3 +163,42 @@ export interface EmergencyContacts {
   technician: EmergencyContactPerson;
   hotline:    EmergencyContactPerson;
 }
+
+// ─── Feedback & Sentiment ───────────────────────────────────────────────────
+
+export interface Feedback {
+  id: number;
+  complaint_id: number;
+  worker_id: number;
+  student_comment: string;
+  student_sentiment: "Positive" | "Neutral" | "Negative" | "Unknown" | null;
+  student_sentiment_score: number | null;
+  created_at: string;
+}
+
+export interface SentimentStats {
+  positive: number;
+  neutral: number;
+  negative: number;
+  positive_percentage: number;
+  neutral_percentage: number;
+  negative_percentage: number;
+}
+
+export interface WorkerSentiment {
+  worker_id: number;
+  worker_name: string;
+  positive: number;
+  neutral: number;
+  negative: number;
+  overall_score: number;
+}
+
+export interface Alert {
+  id: number;
+  worker_id: number;
+  title: string;
+  message: string;
+  is_read: boolean;
+  created_at: string;
+}

@@ -17,7 +17,7 @@ import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import * as ImagePicker from "expo-image-picker";
 import { apiService } from "../../services/api";
-import { Complaint, Comment, ComplaintStatus } from "../../types";
+import { Complaint, Comment, ComplaintStatus, Feedback } from "../../types";
 import { Header } from "../../components/ui/Header";
 import { Card } from "../../components/ui/Card";
 import { Badge } from "../../components/ui/Badge";
@@ -38,6 +38,7 @@ export default function WorkerTaskDetailScreen({ taskId, onBack }: WorkerTaskDet
   const [complaint, setComplaint] = useState<Complaint | null>(null);
   const [comments, setComments] = useState<Comment[]>([]);
   const [newComment, setNewComment] = useState("");
+  const [feedback, setFeedback] = useState<Feedback | null>(null);
   
   const [isLoading, setIsLoading] = useState(true);
   const [isUpdatingStatus, setIsUpdatingStatus] = useState(false);
@@ -53,6 +54,15 @@ export default function WorkerTaskDetailScreen({ taskId, onBack }: WorkerTaskDet
       
       const commData = await apiService.get<Comment[]>(`/complaints/${id}/comments`);
       setComments(commData);
+
+      if (compData.status === "resolved") {
+        try {
+          const fbData = await apiService.get<Feedback>(`/complaints/${id}/feedback`);
+          setFeedback(fbData);
+        } catch (e) {
+          // Ignore
+        }
+      }
     } catch (err) {
       console.error("Failed to load task details:", err);
       Alert.alert("Error", "Could not load task details.");
@@ -309,6 +319,22 @@ export default function WorkerTaskDetailScreen({ taskId, onBack }: WorkerTaskDet
           <StatusTimeline comments={comments} />
         </Card>
 
+        {/* Feedback Section (Visible only when resolved) */}
+        {complaint.status === "resolved" && feedback && (
+          <Card style={styles.card}>
+            <Text style={styles.sectionTitle}>Student Feedback</Text>
+            <View style={styles.feedbackContainer}>
+              <Text style={{ fontStyle: "italic", marginBottom: Theme.spacing.sm, color: Theme.colors.text }}>"{feedback.student_comment}"</Text>
+              <View style={styles.sentimentBadgeContainer}>
+                {feedback.student_sentiment === "Positive" && <Badge type="success" label="😊 Positive" />}
+                {feedback.student_sentiment === "Neutral" && <Badge type="warning" label="😐 Neutral" />}
+                {feedback.student_sentiment === "Negative" && <Badge type="error" label="😞 Negative" />}
+                {feedback.student_sentiment === "Unknown" && <Badge type="info" label="Unknown Sentiment" />}
+              </View>
+            </View>
+          </Card>
+        )}
+
         {/* Add Timeline Comment */}
         <Card style={styles.card}>
           <Text style={styles.sectionTitle}>Post Timeline Comment</Text>
@@ -468,5 +494,16 @@ const styles = StyleSheet.create({
     textAlignVertical: "top",
     paddingTop: 8,
     marginBottom: 12,
+  },
+  feedbackContainer: {
+    backgroundColor: Theme.colors.background,
+    padding: Theme.spacing.md,
+    borderRadius: Theme.roundness.md,
+    borderWidth: 1,
+    borderColor: Theme.colors.border,
+  },
+  sentimentBadgeContainer: {
+    flexDirection: "row",
+    alignItems: "center",
   },
 });

@@ -4,36 +4,41 @@ import { AuthProvider } from "../context/AuthContext";
 import * as Notifications from "expo-notifications";
 import { useEffect } from "react";
 
-Notifications.setNotificationHandler({
-  handleNotification: async () => ({
-    shouldShowAlert: true,
-    shouldPlaySound: true,
-    shouldSetBadge: true,
-  }),
-});
+import { Platform } from "react-native";
+
+if (Platform.OS !== "web") {
+  Notifications.setNotificationHandler({
+    handleNotification: async () => ({
+      shouldShowAlert: true,
+      shouldPlaySound: true,
+      shouldSetBadge: true,
+    }),
+  });
+}
 
 export default function Layout() {
   const router = useRouter();
-  const lastNotificationResponse = Notifications.useLastNotificationResponse();
 
   useEffect(() => {
+    if (Platform.OS === "web") return;
+
     // 1) Handle cold start notification tap
-    if (
-      lastNotificationResponse &&
-      lastNotificationResponse.actionIdentifier === Notifications.DEFAULT_ACTION_IDENTIFIER
-    ) {
-      const data = lastNotificationResponse.notification.request.content.data;
-      const targetId = data?.complaint_id || data?.id || data?.target_id;
-      
-      if (targetId) {
-        setTimeout(() => {
-          router.push({ pathname: "/dashboard", params: { complaint_id: targetId } });
-        }, 500); // slight delay to allow auth to mount
+    Notifications.getLastNotificationResponseAsync().then((response) => {
+      if (
+        response &&
+        response.actionIdentifier === Notifications.DEFAULT_ACTION_IDENTIFIER
+      ) {
+        const data = response.notification.request.content.data;
+        const targetId = data?.complaint_id || data?.id || data?.target_id;
+        
+        if (targetId) {
+          setTimeout(() => {
+            router.push({ pathname: "/dashboard", params: { complaint_id: targetId } });
+          }, 500); // slight delay to allow auth to mount
+        }
       }
-    }
-  }, [lastNotificationResponse]);
+    }).catch(err => console.warn("Failed to get initial notification", err));
 
-  useEffect(() => {
     // 2) Handle notification tap while app is already running
     const subscription = Notifications.addNotificationResponseReceivedListener(response => {
       if (response.actionIdentifier === Notifications.DEFAULT_ACTION_IDENTIFIER) {

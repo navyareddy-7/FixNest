@@ -15,7 +15,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { apiService } from "../../services/api";
-import { Complaint, Comment } from "../../types";
+import { Complaint, Comment, Feedback } from "../../types";
 import { AppHeader as Header } from "../../components/ui/AppHeader";
 import { Card } from "../../components/ui/Card";
 import { Badge } from "../../components/ui/Badge";
@@ -37,8 +37,11 @@ export default function ComplaintDetailScreen({ complaintId, onBack }: Complaint
   const [complaint, setComplaint] = useState<Complaint | null>(null);
   const [comments, setComments] = useState<Comment[]>([]);
   const [newComment, setNewComment] = useState("");
+  const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [newFeedback, setNewFeedback] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   const [isPosting, setIsPosting] = useState(false);
+  const [isPostingFeedback, setIsPostingFeedback] = useState(false);
   
   const router = useRouter();
 
@@ -50,6 +53,15 @@ export default function ComplaintDetailScreen({ complaintId, onBack }: Complaint
       
       const commData = await apiService.get<Comment[]>(`/complaints/${id}/comments`);
       setComments(commData);
+      
+      if (compData.status === "resolved") {
+        try {
+          const fbData = await apiService.get<Feedback>(`/complaints/${id}/feedback`);
+          setFeedback(fbData);
+        } catch (fbErr) {
+          // Feedback might not exist yet, ignore 404
+        }
+      }
     } catch (err) {
       console.error("Failed to load complaint detail:", err);
       Alert.alert("Error", "Could not load complaint details.");
@@ -90,6 +102,30 @@ export default function ComplaintDetailScreen({ complaintId, onBack }: Complaint
       Alert.alert("Comment Failed", err.message || "Failed to post your comment.");
     } finally {
       setIsPosting(false);
+    }
+  };
+
+  const handlePostFeedback = async () => {
+    if (!newFeedback.trim() || !id) return;
+    setIsPostingFeedback(true);
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+
+    try {
+      const fbData = await apiService.post<Feedback>(`/complaints/${id}/feedback`, {
+        student_comment: newFeedback.trim(),
+      });
+      setFeedback(fbData);
+      setNewFeedback("");
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+      if (Platform.OS === "web") {
+        window.alert("Feedback Added Successfully.");
+      } else {
+        Alert.alert("Success", "Feedback Added.");
+      }
+    } catch (err: any) {
+      Alert.alert("Feedback Failed", err.message || "Failed to post your feedback.");
+    } finally {
+      setIsPostingFeedback(false);
     }
   };
 
@@ -186,6 +222,42 @@ export default function ComplaintDetailScreen({ complaintId, onBack }: Complaint
         <Card style={styles.card}>
           <StatusTimeline comments={comments} />
         </Card>
+
+        {/* Feedback Section (Visible only when resolved) */}
+        {complaint.status === "resolved" && (
+          <Card style={styles.card}>
+            <Typography variant="h3" style={{ marginBottom: Theme.spacing.sm }}>Service Feedback</Typography>
+            {feedback ? (
+              <View style={styles.feedbackContainer}>
+                <Typography variant="body" style={{ fontStyle: "italic", marginBottom: Theme.spacing.sm }}>"{feedback.student_comment}"</Typography>
+                <View style={styles.sentimentBadgeContainer}>
+                  {feedback.student_sentiment === "Positive" && <Badge type="success" label="😊 Positive" />}
+                  {feedback.student_sentiment === "Neutral" && <Badge type="warning" label="😐 Neutral" />}
+                  {feedback.student_sentiment === "Negative" && <Badge type="error" label="😞 Negative" />}
+                  {feedback.student_sentiment === "Unknown" && <Badge type="info" label="Unknown Sentiment" />}
+                </View>
+              </View>
+            ) : (
+              <View>
+                <Input
+                  placeholder="How was the service? (e.g., Excellent work. The electrician fixed everything quickly.)"
+                  value={newFeedback}
+                  onChangeText={setNewFeedback}
+                  multiline
+                  numberOfLines={2}
+                  style={styles.commentInput}
+                />
+                <Button
+                  title="Submit Feedback"
+                  onPress={handlePostFeedback}
+                  loading={isPostingFeedback}
+                  disabled={!newFeedback.trim()}
+                  variant="primary"
+                />
+              </View>
+            )}
+          </Card>
+        )}
 
         {/* Post Comment Section */}
         <Card style={styles.card}>
@@ -290,5 +362,16 @@ const styles = StyleSheet.create({
     textAlignVertical: "top",
     paddingTop: Theme.spacing.xs,
     marginBottom: Theme.spacing.sm,
+  },
+  feedbackContainer: {
+    backgroundColor: Theme.colors.background,
+    padding: Theme.spacing.md,
+    borderRadius: Theme.roundness.md,
+    borderWidth: 1,
+    borderColor: Theme.colors.border,
+  },
+  sentimentBadgeContainer: {
+    flexDirection: "row",
+    alignItems: "center",
   },
 });

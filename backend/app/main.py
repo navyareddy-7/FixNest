@@ -58,6 +58,27 @@ try:
                     else:
                         print(f"[WARN] Error adding staff_category column: {e}")
 
+        # Ensure sentiment columns exist in feedbacks table
+        if "feedbacks" in tables:
+            with engine.begin() as conn:
+                try:
+                    conn.execute(text("ALTER TABLE feedbacks ADD COLUMN student_sentiment VARCHAR;"))
+                    print("[OK] Added student_sentiment column to feedbacks table.")
+                except Exception as e:
+                    if "already exists" in str(e).lower() or "duplicate column" in str(e).lower():
+                        pass
+                    else:
+                        print(f"[WARN] Error adding student_sentiment column: {e}")
+                        
+                try:
+                    conn.execute(text("ALTER TABLE feedbacks ADD COLUMN student_sentiment_score FLOAT;"))
+                    print("[OK] Added student_sentiment_score column to feedbacks table.")
+                except Exception as e:
+                    if "already exists" in str(e).lower() or "duplicate column" in str(e).lower():
+                        pass
+                    else:
+                        print(f"[WARN] Error adding student_sentiment_score column: {e}")
+
     except Exception as ie:
         print(f"[WARN] Table inspection warning: {ie}")
 

@@ -14,7 +14,7 @@ import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { apiService } from "../../services/api";
 import { useAuth } from "../../context/AuthContext";
-import { Analytics, Complaint } from "../../types";
+import { Analytics, Complaint, SentimentStats, WorkerSentiment, Alert } from "../../types";
 import { Header } from "../../components/ui/Header";
 import { Card } from "../../components/ui/Card";
 import { ResponsiveContainer } from "../../components/ui/ResponsiveContainer";
@@ -87,6 +87,9 @@ const STAT_CARDS: StatCard[] = [
 export default function AdminDashboardScreen() {
   const [activeView, setActiveView] = useState<MainView>("dashboard");
   const [analytics, setAnalytics] = useState<Analytics | null>(null);
+  const [sentimentStats, setSentimentStats] = useState<SentimentStats | null>(null);
+  const [workerSentiment, setWorkerSentiment] = useState<WorkerSentiment[]>([]);
+  const [alerts, setAlerts] = useState<Alert[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -163,12 +166,36 @@ export default function AdminDashboardScreen() {
       };
 
       setAnalytics(data);
+
+      try {
+        const stats = await apiService.get<SentimentStats>("/admin/sentiment-stats");
+        setSentimentStats(stats);
+        
+        const workerStats = await apiService.get<WorkerSentiment[]>("/admin/worker-sentiment");
+        setWorkerSentiment(workerStats);
+        
+        const alertsData = await apiService.get<Alert[]>("/admin/alerts");
+        setAlerts(alertsData);
+      } catch (sentimentErr) {
+        console.warn("Failed to load sentiment/alerts", sentimentErr);
+      }
+      
     } catch (err: any) {
       console.error("Failed to load admin analytics:", err);
       setError(err.message || "Could not load dashboard data.");
     } finally {
       setIsLoading(false);
       setRefreshing(false);
+    }
+  };
+
+  const handleMarkAlertRead = async (id: number) => {
+    try {
+      await apiService.patch(`/admin/alerts/${id}/read`, {});
+      setAlerts(alerts.filter(a => a.id !== id));
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+    } catch (e) {
+      console.warn("Failed to mark alert as read", e);
     }
   };
 
@@ -450,6 +477,69 @@ export default function AdminDashboardScreen() {
               ))
             )}
           </Card>
+
+          {/* ── Service Satisfaction (Sentiment) ── */}
+          {sentimentStats && (
+            <Card style={styles.card}>
+              <Text style={styles.sectionTitle}>Service Satisfaction</Text>
+              <View style={styles.sentimentRow}>
+                <View style={styles.sentimentItem}>
+                  <Text style={styles.sentimentEmoji}>😊</Text>
+                  <Text style={styles.sentimentPercent}>{sentimentStats.positive_percentage}%</Text>
+                  <Text style={styles.sentimentLabel}>Positive ({sentimentStats.positive})</Text>
+                </View>
+                <View style={styles.sentimentItem}>
+                  <Text style={styles.sentimentEmoji}>😐</Text>
+                  <Text style={styles.sentimentPercent}>{sentimentStats.neutral_percentage}%</Text>
+                  <Text style={styles.sentimentLabel}>Neutral ({sentimentStats.neutral})</Text>
+                </View>
+                <View style={styles.sentimentItem}>
+                  <Text style={styles.sentimentEmoji}>😞</Text>
+                  <Text style={styles.sentimentPercent}>{sentimentStats.negative_percentage}%</Text>
+                  <Text style={styles.sentimentLabel}>Negative ({sentimentStats.negative})</Text>
+                </View>
+              </View>
+            </Card>
+          )}
+
+          {/* ── Top Performing Workers ── */}
+          {workerSentiment.length > 0 && (
+            <Card style={styles.card}>
+              <Text style={styles.sectionTitle}>Top Performing Workers</Text>
+              {workerSentiment.slice(0, 3).map((w, idx) => (
+                <View key={w.worker_id} style={styles.workerRow}>
+                  <View style={{ flexDirection: "row", alignItems: "center" }}>
+                    <Text style={styles.workerRank}>#{idx + 1}</Text>
+                    <Text style={styles.workerName}>{w.worker_name}</Text>
+                  </View>
+                  <View style={styles.catValBox}>
+                    <Text style={styles.catValText}>{w.overall_score}% Pos</Text>
+                  </View>
+                </View>
+              ))}
+            </Card>
+          )}
+
+          {/* ── Recent Alerts ── */}
+          {alerts.length > 0 && (
+            <Card style={styles.card}>
+              <Text style={styles.sectionTitle}>Recent Alerts</Text>
+              {alerts.filter(a => !a.is_read).map(alert => (
+                <View key={alert.id} style={styles.alertItem}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.alertTitle}>{alert.title}</Text>
+                    <Text style={styles.alertMessage}>{alert.message}</Text>
+                  </View>
+                  <TouchableOpacity onPress={() => handleMarkAlertRead(alert.id)} style={styles.alertDismissBtn}>
+                    <Ionicons name="checkmark-circle-outline" size={24} color={Theme.colors.primary} />
+                  </TouchableOpacity>
+                </View>
+              ))}
+              {alerts.filter(a => !a.is_read).length === 0 && (
+                <Text style={styles.emptyText}>No unread alerts.</Text>
+              )}
+            </Card>
+          )}
         </ResponsiveContainer>
       </ScrollView>
     </View>
@@ -579,4 +669,20 @@ const styles = StyleSheet.create({
   },
   catValText: { fontSize: 12, fontWeight: "700", color: Theme.colors.primary },
   emptyText: { color: Theme.colors.textLight, fontStyle: "italic", textAlign: "center" },
+
+  // Sentiment
+  sentimentRow: { flexDirection: "row", justifyContent: "space-between", marginVertical: 10 },
+  sentimentItem: { alignItems: "center", flex: 1 },
+  sentimentEmoji: { fontSize: 28, marginBottom: 4 },
+  sentimentPercent: { fontSize: 18, fontWeight: "800", color: Theme.colors.text },
+  sentimentLabel: { fontSize: 11, color: Theme.colors.textLight, fontWeight: "600", textTransform: "uppercase" },
+
+  workerRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: Theme.colors.border },
+  workerRank: { fontSize: 14, fontWeight: "800", color: Theme.colors.primary, width: 24 },
+  workerName: { fontSize: 14, fontWeight: "600", color: Theme.colors.text, marginLeft: 8 },
+
+  alertItem: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", backgroundColor: Theme.colors.error + "15", padding: 12, borderRadius: 8, marginBottom: 8, borderWidth: 1, borderColor: Theme.colors.error + "30" },
+  alertTitle: { fontSize: 13, fontWeight: "700", color: Theme.colors.error, marginBottom: 4 },
+  alertMessage: { fontSize: 12, color: Theme.colors.text, lineHeight: 16 },
+  alertDismissBtn: { padding: 4, marginLeft: 8 },
 });
