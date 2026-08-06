@@ -1,57 +1,43 @@
 import logging
+from textblob import TextBlob
 
 logger = logging.getLogger(__name__)
 
-# Global sentiment model pipeline
-sentiment_pipeline = None
-
 def load_model():
     """
-    Load the HuggingFace transformers model.
-    Call this once on startup.
+    Initialize TextBlob (no heavy model loading required).
     """
-    global sentiment_pipeline
-    try:
-        from transformers import pipeline
-        logger.info("Loading sentiment analysis model...")
-        # Using a widely adopted model for sentiment analysis
-        sentiment_pipeline = pipeline("sentiment-analysis", model="cardiffnlp/twitter-roberta-base-sentiment-latest")
-        logger.info("Sentiment analysis model loaded successfully.")
-    except ImportError:
-        logger.error("transformers or torch not installed. Please add them to requirements.")
-    except Exception as e:
-        logger.error(f"Error loading sentiment model: {e}")
+    logger.info("Using TextBlob for lightweight sentiment analysis.")
 
 def analyze_sentiment(text: str) -> dict:
     """
-    Analyzes sentiment of the text.
+    Analyzes sentiment of the text using TextBlob.
     Returns {"label": "Positive" | "Neutral" | "Negative" | "Unknown", "score": float | None}
     """
     if not text or not text.strip():
         return {"label": "Unknown", "score": None}
 
-    if sentiment_pipeline is None:
-        logger.warning("Sentiment pipeline not loaded. Returning Unknown.")
-        return {"label": "Unknown", "score": None}
-
     try:
-        # truncate text to avoid max length issues with transformers (RoBERTa supports 512 tokens)
-        truncated_text = text[:1500] 
-        result = sentiment_pipeline(truncated_text)[0]
+        blob = TextBlob(text)
+        polarity = blob.sentiment.polarity
         
-        # Mapping cardiffnlp model outputs to our expected labels
-        label_map = {
-            "positive": "Positive",
-            "neutral": "Neutral",
-            "negative": "Negative"
-        }
-        
-        raw_label = result["label"].lower()
-        
+        # Determine label based on polarity
+        # Polarity is between -1.0 and 1.0
+        if polarity > 0.1:
+            label = "Positive"
+        elif polarity < -0.1:
+            label = "Negative"
+        else:
+            label = "Neutral"
+            
+        # Map polarity (-1.0 to 1.0) to a percentage (0 to 100)
+        percentage_score = (polarity + 1) * 50.0
+            
         return {
-            "label": label_map.get(raw_label, "Unknown"),
-            "score": float(result["score"])
+            "label": label,
+            "score": round(percentage_score, 2)
         }
     except Exception as e:
         logger.error(f"Error during sentiment analysis: {e}")
         return {"label": "Unknown", "score": None}
+

@@ -13,7 +13,8 @@ from app.core import security
 from app.core.config import settings
 from app.models.user import User
 from app.schemas.user import UserResponse, UserUpdate, Token, ChangePasswordRequest
-
+from app.models.feedback import Feedback
+from sqlalchemy import func
 router = APIRouter()
 
 
@@ -83,6 +84,34 @@ def read_user_me(
     Get current logged-in user profile.
     """
     return current_user
+
+@router.get("/me/worker-stats")
+def read_user_me_worker_stats(
+    db: Session = Depends(deps.get_db),
+    current_user: User = Depends(deps.get_current_user),
+) -> Any:
+    """
+    Get worker stats including feedback satisfaction.
+    """
+    if current_user.role != "worker":
+        raise HTTPException(status_code=403, detail="Not authorized")
+        
+    feedbacks = db.query(Feedback).filter(Feedback.worker_id == current_user.id).all()
+    
+    positive = sum(1 for f in feedbacks if f.student_sentiment == "Positive")
+    neutral = sum(1 for f in feedbacks if f.student_sentiment == "Neutral")
+    negative = sum(1 for f in feedbacks if f.student_sentiment == "Negative")
+    
+    # Calculate average satisfaction score from 0 to 100
+    valid_scores = [f.student_sentiment_score for f in feedbacks if f.student_sentiment_score is not None]
+    overall_satisfaction = int(sum(valid_scores) / len(valid_scores)) if valid_scores else 100
+    
+    return {
+        "positive": positive,
+        "neutral": neutral,
+        "negative": negative,
+        "overall_satisfaction": overall_satisfaction
+    }
 
 
 @router.put("/me", response_model=UserResponse)

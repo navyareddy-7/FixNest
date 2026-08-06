@@ -35,6 +35,7 @@ export default function WorkerDashboardScreen() {
   const [filteredTasks, setFilteredTasks] = useState<Complaint[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [activeEmergenciesCount, setActiveEmergenciesCount] = useState(0);
+  const [workerStats, setWorkerStats] = useState<any>(null);
   const [refreshing, setRefreshing] = useState(false);
   const [activeFilter, setActiveFilter] = useState<"all" | ComplaintStatus>("all");
   const [searchQuery, setSearchQuery] = useState("");
@@ -91,6 +92,13 @@ export default function WorkerDashboardScreen() {
         setActiveEmergenciesCount(activeEms.length);
       } catch (e) {
         console.warn("Could not fetch active emergencies", e);
+      }
+      
+      try {
+        const statsData = await apiService.get<any>("/auth/me/worker-stats");
+        setWorkerStats(statsData);
+      } catch (e) {
+        console.warn("Could not fetch worker stats", e);
       }
     } catch (err) {
       console.error("Failed to load tasks:", err);
@@ -300,9 +308,34 @@ export default function WorkerDashboardScreen() {
                 <Text style={[styles.statNum, { color: Theme.colors.resolved }]}>
                   {stats.resolved}
                 </Text>
-                <Text style={styles.statLabel}>Completed</Text>
+                <Text style={styles.statLabel}>Resolved</Text>
               </View>
             </View>
+
+            {/* Performance Reviews */}
+            {workerStats && (
+              <Card style={{ marginHorizontal: Theme.spacing.lg, marginBottom: Theme.spacing.md }}>
+                <Text style={styles.sectionTitle}>Performance Reviews</Text>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
+                  <Text style={{ color: Theme.colors.success, fontWeight: "600" }}>Positive Reviews :</Text>
+                  <Text style={{ fontWeight: "700" }}>{workerStats.positive}</Text>
+                </View>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
+                  <Text style={{ color: Theme.colors.warning, fontWeight: "600" }}>Neutral Reviews  :</Text>
+                  <Text style={{ fontWeight: "700" }}>{workerStats.neutral}</Text>
+                </View>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 12 }}>
+                  <Text style={{ color: Theme.colors.error, fontWeight: "600" }}>Negative Reviews :</Text>
+                  <Text style={{ fontWeight: "700" }}>{workerStats.negative}</Text>
+                </View>
+                <View style={{ borderTopWidth: 1, borderTopColor: Theme.colors.border, paddingTop: 12, flexDirection: 'row', justifyContent: 'space-between' }}>
+                  <Text style={{ fontWeight: "bold", fontSize: 16 }}>Overall Satisfaction :</Text>
+                  <Text style={{ fontWeight: "bold", fontSize: 16, color: Theme.colors.primary }}>{workerStats.overall_satisfaction}%</Text>
+                </View>
+              </Card>
+            )}
+
+            {/* Search and Filters */}
           </>
         )}
 

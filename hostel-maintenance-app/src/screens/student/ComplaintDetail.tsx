@@ -231,9 +231,9 @@ export default function ComplaintDetailScreen({ complaintId, onBack }: Complaint
               <View style={styles.feedbackContainer}>
                 <Typography variant="body" style={{ fontStyle: "italic", marginBottom: Theme.spacing.sm }}>"{feedback.student_comment}"</Typography>
                 <View style={styles.sentimentBadgeContainer}>
-                  {feedback.student_sentiment === "Positive" && <Badge type="success" label={`😊 Positive (Score: ${feedback.student_sentiment_score?.toFixed(2) || "N/A"})`} />}
-                  {feedback.student_sentiment === "Neutral" && <Badge type="warning" label={`😐 Neutral (Score: ${feedback.student_sentiment_score?.toFixed(2) || "N/A"})`} />}
-                  {feedback.student_sentiment === "Negative" && <Badge type="error" label={`😞 Negative (Score: ${feedback.student_sentiment_score?.toFixed(2) || "N/A"})`} />}
+                  {feedback.student_sentiment === "Positive" && <Badge type="success" label={`😊 Positive (Score: ${feedback.student_sentiment_score?.toFixed(0) || "N/A"}%)`} />}
+                  {feedback.student_sentiment === "Neutral" && <Badge type="warning" label={`😐 Neutral (Score: ${feedback.student_sentiment_score?.toFixed(0) || "N/A"}%)`} />}
+                  {feedback.student_sentiment === "Negative" && <Badge type="error" label={`😞 Negative (Score: ${feedback.student_sentiment_score?.toFixed(0) || "N/A"}%)`} />}
                   {feedback.student_sentiment === "Unknown" && <Badge type="info" label="Unknown Sentiment" />}
                 </View>
               </View>
