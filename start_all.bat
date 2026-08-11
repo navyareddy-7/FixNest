@@ -1,0 +1,3 @@
+@echo off
+echo Starting all services...
+concurrently -n "BACKEND,APP,WEB" -c "bgBlue.bold,bgMagenta.bold,bgCyan.bold" "cd backend && uvicorn app.main:app --reload" "cd hostel-maintenance-app && npm start" "cd hostel-maintenance-web && npm run web"

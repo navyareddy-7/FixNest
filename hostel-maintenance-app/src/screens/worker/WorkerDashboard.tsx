@@ -169,7 +169,7 @@ export default function WorkerDashboardScreen() {
 
   const renderTaskCard = ({ item }: { item: Complaint }) => {
     const getIconByCategory = (category: string) => {
-      switch (category.toLowerCase()) {
+      switch (String(category || "").toLowerCase()) {
         case "plumbing":
           return "water-outline";
         case "electrical":
@@ -262,9 +262,16 @@ export default function WorkerDashboardScreen() {
       >
         <ResponsiveContainer>
         
-        <ScrollView
+        <FlatList
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{ flexGrow: 1, paddingBottom: 24 }}
+          data={isLoading ? [] : filteredTasks}
+          keyExtractor={(item) => item.id.toString()}
+          renderItem={({ item }) => (
+            <View style={{ paddingHorizontal: Theme.spacing.lg }}>
+              {renderTaskCard({ item })}
+            </View>
+          )}
           refreshControl={
             <RefreshControl
               refreshing={refreshing}
@@ -272,126 +279,120 @@ export default function WorkerDashboardScreen() {
               colors={[Theme.colors.secondary]}
             />
           }
-        >
-          {!isKeyboardVisible && (
+          ListHeaderComponent={
             <>
-              {/* Welcome Banner */}
-              <View style={styles.welcomeBanner}>
-                <Text style={styles.welcomeSubtitle}>Staff Dashboard</Text>
-                <Text style={styles.welcomeTitle}>Hello, {user?.full_name}</Text>
-              </View>
-
-              {/* Emergency SOS Monitor Card */}
-              <View style={{ paddingHorizontal: Theme.spacing.lg, marginBottom: Theme.spacing.md }}>
-                <TouchableOpacity
-                  style={[styles.emergencyActionCard, activeEmergenciesCount > 0 && styles.emergencyActionCardActive]}
-                  onPress={() => setActiveView("emergency")}
-                  activeOpacity={0.85}
-                >
-                  <View style={styles.emergencyActionRow}>
-                    <Ionicons name="alert-circle-outline" size={24} color="#FFFFFF" />
-                    <View style={{ marginLeft: 12, flex: 1 }}>
-                      <Text style={styles.emergencyActionTitle}>Emergency SOS Monitor</Text>
-                      <Text style={styles.emergencyActionDesc}>
-                        {activeEmergenciesCount > 0
-                          ? `${activeEmergenciesCount} active emergency/emergencies requiring attention!`
-                          : "View and respond to emergencies"}
-                      </Text>
-                    </View>
-                    <Ionicons name="chevron-forward" size={20} color="#FFFFFF" />
+              {!isKeyboardVisible && (
+                <>
+                  {/* Welcome Banner */}
+                  <View style={styles.welcomeBanner}>
+                    <Text style={styles.welcomeSubtitle}>Staff Dashboard</Text>
+                    <Text style={styles.welcomeTitle}>Hello, {user?.full_name}</Text>
                   </View>
-                </TouchableOpacity>
+
+                  {/* Emergency SOS Monitor Card */}
+                  <View style={{ paddingHorizontal: Theme.spacing.lg, marginBottom: Theme.spacing.md }}>
+                    <TouchableOpacity
+                      style={[styles.emergencyActionCard, activeEmergenciesCount > 0 && styles.emergencyActionCardActive]}
+                      onPress={() => setActiveView("emergency")}
+                      activeOpacity={0.85}
+                    >
+                      <View style={styles.emergencyActionRow}>
+                        <Ionicons name="alert-circle-outline" size={24} color="#FFFFFF" />
+                        <View style={{ marginLeft: 12, flex: 1 }}>
+                          <Text style={styles.emergencyActionTitle}>Emergency SOS Monitor</Text>
+                          <Text style={styles.emergencyActionDesc}>
+                            {activeEmergenciesCount > 0
+                              ? `${activeEmergenciesCount} active emergency/emergencies requiring attention!`
+                              : "View and respond to emergencies"}
+                          </Text>
+                        </View>
+                        <Ionicons name="chevron-forward" size={20} color="#FFFFFF" />
+                      </View>
+                    </TouchableOpacity>
+                  </View>
+
+                  {/* Stats Board */}
+                  <View style={styles.statsContainer}>
+                    <View style={styles.statBox}>
+                      <Text style={styles.statNum}>{stats.total}</Text>
+                      <Text style={styles.statLabel}>Total Tasks</Text>
+                    </View>
+                    <View style={[styles.statBox, styles.statBorder]}>
+                      <Text style={[styles.statNum, { color: Theme.colors.in_progress }]}>
+                        {stats.active}
+                      </Text>
+                      <Text style={styles.statLabel}>Active</Text>
+                    </View>
+                    <View style={styles.statBox}>
+                      <Text style={[styles.statNum, { color: Theme.colors.resolved }]}>
+                        {stats.resolved}
+                      </Text>
+                      <Text style={styles.statLabel}>Resolved</Text>
+                    </View>
+                  </View>
+                </>
+              )}
+
+              {/* Performance Reviews - placed above Filters/Search */}
+              {workerStats && (
+                <Card style={{ marginHorizontal: Theme.spacing.lg, marginBottom: Theme.spacing.md }}>
+                  <Text style={styles.sectionTitle}>Performance Reviews</Text>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
+                    <Text style={{ color: Theme.colors.success, fontWeight: "600" }}>Positive Reviews :</Text>
+                    <Text style={{ fontWeight: "700" }}>{workerStats.positive}</Text>
+                  </View>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
+                    <Text style={{ color: Theme.colors.warning, fontWeight: "600" }}>Neutral Reviews  :</Text>
+                    <Text style={{ fontWeight: "700" }}>{workerStats.neutral}</Text>
+                  </View>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+                    <Text style={{ color: Theme.colors.error, fontWeight: "600" }}>Negative Reviews :</Text>
+                    <Text style={{ fontWeight: "700" }}>{workerStats.negative}</Text>
+                  </View>
+                </Card>
+              )}
+
+              {/* Filter Horizontal Scroll */}
+              <View style={styles.filterContainer}>
+                {renderFilterPill("all", "All Jobs")}
+                {renderFilterPill("in_progress", "Active")}
+                {renderFilterPill("resolved", "Completed")}
               </View>
 
-              {/* Stats Board */}
-              <View style={styles.statsContainer}>
-                <View style={styles.statBox}>
-                  <Text style={styles.statNum}>{stats.total}</Text>
-                  <Text style={styles.statLabel}>Total Tasks</Text>
-                </View>
-                <View style={[styles.statBox, styles.statBorder]}>
-                  <Text style={[styles.statNum, { color: Theme.colors.in_progress }]}>
-                    {stats.active}
-                  </Text>
-                  <Text style={styles.statLabel}>Active</Text>
-                </View>
-                <View style={styles.statBox}>
-                  <Text style={[styles.statNum, { color: Theme.colors.resolved }]}>
-                    {stats.resolved}
-                  </Text>
-                  <Text style={styles.statLabel}>Resolved</Text>
-                </View>
+              <View style={styles.searchContainer}>
+                <Input
+                  placeholder="Search jobs, locations, or issues..."
+                  iconName="search-outline"
+                  value={searchQuery}
+                  onChangeText={setSearchQuery}
+                />
               </View>
             </>
-          )}
-
-          {/* Performance Reviews - placed above Filters/Search */}
-          {workerStats && (
-            <Card style={{ marginHorizontal: Theme.spacing.lg, marginBottom: Theme.spacing.md }}>
-              <Text style={styles.sectionTitle}>Performance Reviews</Text>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
-                <Text style={{ color: Theme.colors.success, fontWeight: "600" }}>Positive Reviews :</Text>
-                <Text style={{ fontWeight: "700" }}>{workerStats.positive}</Text>
+          }
+          ListEmptyComponent={
+            isLoading ? (
+              <View style={styles.loader}>
+                <ActivityIndicator size="large" color={Theme.colors.secondary} />
+                <Text style={styles.loaderText}>Loading tasks...</Text>
               </View>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 }}>
-                <Text style={{ color: Theme.colors.warning, fontWeight: "600" }}>Neutral Reviews  :</Text>
-                <Text style={{ fontWeight: "700" }}>{workerStats.neutral}</Text>
+            ) : (
+              <View style={[styles.emptyContainer, { paddingHorizontal: Theme.spacing.lg }]}>
+                <Ionicons
+                  name="clipboard-outline"
+                  size={64}
+                  color={Theme.colors.textLight}
+                  style={styles.emptyIcon}
+                />
+                <Text style={styles.emptyTitle}>No Tasks Assigned</Text>
+                <Text style={styles.emptyDesc}>
+                  {activeFilter === "all"
+                    ? "You have zero maintenance tasks currently assigned."
+                    : `You have no tasks in '${String(activeFilter || "").replace("_", " ")}' status.`}
+                </Text>
               </View>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-                <Text style={{ color: Theme.colors.error, fontWeight: "600" }}>Negative Reviews :</Text>
-                <Text style={{ fontWeight: "700" }}>{workerStats.negative}</Text>
-              </View>
-            </Card>
-          )}
-
-          {/* Filter Horizontal Scroll */}
-          <View style={styles.filterContainer}>
-            {renderFilterPill("all", "All Jobs")}
-            {renderFilterPill("in_progress", "Active")}
-            {renderFilterPill("resolved", "Completed")}
-          </View>
-
-          <View style={styles.searchContainer}>
-            <Input
-              placeholder="Search jobs, locations, or issues..."
-              iconName="search-outline"
-              value={searchQuery}
-              onChangeText={setSearchQuery}
-            />
-          </View>
-
-          {isLoading ? (
-            <View style={styles.loader}>
-              <ActivityIndicator size="large" color={Theme.colors.secondary} />
-              <Text style={styles.loaderText}>Loading tasks...</Text>
-            </View>
-          ) : (
-            <View style={styles.listContent}>
-              {filteredTasks.length === 0 ? (
-                <View style={styles.emptyContainer}>
-                  <Ionicons
-                    name="clipboard-outline"
-                    size={64}
-                    color={Theme.colors.textLight}
-                    style={styles.emptyIcon}
-                  />
-                  <Text style={styles.emptyTitle}>No Tasks Assigned</Text>
-                  <Text style={styles.emptyDesc}>
-                    {activeFilter === "all"
-                      ? "You have zero maintenance tasks currently assigned."
-                      : `You have no tasks in '${String(activeFilter || "").replace("_", " ")}' status.`}
-                  </Text>
-                </View>
-              ) : (
-                filteredTasks.map((item) => (
-                  <View key={item.id.toString()}>
-                    {renderTaskCard({ item })}
-                  </View>
-                ))
-              )}
-            </View>
-          )}
-        </ScrollView>
+            )
+          }
+        />
       </ResponsiveContainer>
       </KeyboardAvoidingView>
     </View>

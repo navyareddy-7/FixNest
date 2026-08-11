@@ -1,4 +1,5 @@
 import logging
+# pyrefly: ignore [missing-import]
 from textblob import TextBlob
 
 logger = logging.getLogger(__name__)
